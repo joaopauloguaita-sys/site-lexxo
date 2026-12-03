@@ -420,3 +420,5 @@ footer.rodape .fim { border-top: 1px solid rgba(255,255,255,.12); margin-top: 28
 .vitrine .ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 44px; }
 @media (max-width: 560px) { .player .play { width: 78px; height: 78px; margin: -39px 0 0 -39px; } .player .play::before { margin: -14px 0 0 -9px; border-width: 14px 0 14px 24px; } .player { transform: none; border-radius: 16px; } }
 @media (prefers-reduced-motion: reduce) { .player .play::after { animation: none; } .player { transition: none; } }
+
+footer .aviso-indep, footer.rodape .aviso-indep { margin: 14px 0 0; font-size: .8rem; line-height: 1.5; color: #8D95C9; max-width: 60em; }
