@@ -21,109 +21,194 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <style>
-/* Cartão de exemplo do hero (dados fictícios) */
-.proc { position: relative; width: min(360px, 100%); background: #fff; color: var(--ink); border-radius: 18px; padding: 22px 22px 24px; box-shadow: 0 24px 50px rgba(0,0,0,.45); transform: rotate(-2deg); }
-.proc .p-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-family: var(--mono); font-size: .8rem; color: var(--muted); }
-.proc .p-tag { background: #E4E9FF; color: var(--blue); font-weight: 600; padding: 3px 10px; border-radius: 999px; }
-.proc h3 { font-family: var(--display); font-size: 1.25rem; line-height: 1.15; margin: 12px 0 2px; }
-.proc .p-sub { color: var(--muted); font-size: .92rem; margin: 0 0 14px; }
-.proc .p-sep { border-top: 1px solid var(--line); margin: 12px 0; }
-.proc .p-row { display: flex; justify-content: space-between; gap: 12px; font-size: .95rem; margin: 6px 0; }
-.proc .p-row span:first-child { color: var(--muted); }
-.proc .p-row b { text-align: right; }
-.proc .p-prazo { margin-top: 14px; border: 2px solid #1B9B4B; color: #0B6B2E; border-radius: 12px; padding: 8px 12px; font-weight: 700; font-size: .95rem; }
-.proc .p-aviso { position: absolute; right: -10px; top: -14px; background: var(--cyan); color: var(--navy); font-family: var(--mono); font-weight: 600; font-size: .75rem; padding: 4px 10px; border-radius: 999px; transform: rotate(4deg); }
-.proc-stage { position: relative; display: flex; justify-content: center; }
-.proc-stage::before { content: ""; position: absolute; inset: 8% 6%; background: radial-gradient(closest-side, rgba(11,59,245,.55), rgba(210,29,240,.25) 60%, transparent); filter: blur(30px); }
+.sx-hero { padding: 24px 0 64px; }
+.sx-hero-g { display: grid; grid-template-columns: 1fr 1.15fr; gap: 44px; align-items: center; padding-top: 22px; }
+.sx-hero h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2.1rem, 4.6vw, 3.5rem); line-height: 1.04; letter-spacing: -.02em; margin: 0 0 18px; }
+.sx-hero .lead { font-size: 1.15rem; color: #C9CFF2; max-width: 33em; margin: 0 0 26px; }
+.sx-hero .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.sx-hero small { display: block; margin-top: 14px; color: #8D95C9; }
+.sx-stage { position: relative; }
+.sx-stage::before { content: ""; position: absolute; inset: 6% 2%; background: radial-gradient(closest-side, rgba(11,59,245,.6), rgba(210,29,240,.28) 62%, transparent); filter: blur(34px); }
+.sx-stage .sx-frame { position: relative; transform: perspective(1400px) rotateY(-7deg) rotateX(2deg); }
+.sx-frame { background: #0E1440; border-radius: 14px; overflow: hidden; box-shadow: 0 28px 60px rgba(7,11,46,.45), 0 0 0 1px rgba(255,255,255,.08); }
+.sx-bar { display: flex; gap: 6px; padding: 10px 14px; background: #161C52; }
+.sx-bar i { width: 10px; height: 10px; border-radius: 50%; background: #3B4486; display: block; }
+.sx-frame img { width: 100%; display: block; }
+.sx-selo { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+.sx-selo span { font-family: var(--mono); font-size: .78rem; color: #C9CFF2; border: 1px solid rgba(255,255,255,.22); border-radius: 999px; padding: 5px 12px; }
+.sx-pain { background: #fff; border-bottom: 1px solid var(--line); }
+.sx-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.sx-card { background: var(--paper); border: 2px solid var(--line); border-radius: 18px; padding: 22px; }
+.sx-card h3 { font-family: var(--display); font-size: 1.15rem; margin: 12px 0 6px; line-height: 1.15; }
+.sx-card p { margin: 0; color: var(--muted); font-size: .96rem; }
+.sx-ic { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; color: #fff; background: linear-gradient(145deg, #1B2BD8, #7A1FD8 60%, #D21DF0); }
+.sx-row { padding: 80px 0; }
+.sx-alt { background: #fff; }
+.sx-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 54px; align-items: center; }
+.sx-rev { grid-template-columns: 1.25fr 1fr; }
+.sx-rev .sx-text { order: 2; }
+.sx-k { font-family: var(--mono); font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); margin: 0 0 10px; font-weight: 600; }
+.sx-row h2 { margin-bottom: 16px; }
+.sx-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 11px; }
+.sx-list li { position: relative; padding-left: 28px; color: var(--ink); }
+.sx-list li::before { content: ""; position: absolute; left: 0; top: .4em; width: 16px; height: 16px; border-radius: 50%; background: linear-gradient(145deg, #1B2BD8, #D21DF0); }
+.sx-list li::after { content: ""; position: absolute; left: 5px; top: calc(.4em + 4px); width: 5px; height: 8px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg) scale(.9); transform-origin: center; margin-top: -2px; }
+.sx-vis .sx-frame { box-shadow: 0 22px 50px rgba(11,59,245,.16), 0 0 0 1px var(--line); }
+.sx-phones { display: flex; gap: 22px; justify-content: center; align-items: flex-start; }
+.sx-phone { width: min(230px, 44%); border-radius: 28px; padding: 8px; background: #0E1440; box-shadow: 0 22px 50px rgba(11,59,245,.22), 0 0 0 1px var(--line); }
+.sx-phone img { border-radius: 21px; width: 100%; }
+.sx-p2 { margin-top: 34px; }
+.sx-dark { background: var(--navy); color: #fff; }
+.sx-dark .intro { color: #C9CFF2; }
+.sx-sec { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.sx-sec div { background: var(--navy-2); border: 1px solid rgba(255,255,255,.12); border-radius: 18px; padding: 22px; }
+.sx-sec h3 { font-family: var(--display); font-size: 1.1rem; margin: 12px 0 6px; }
+.sx-sec p { margin: 0; color: #C9CFF2; font-size: .95rem; }
+.sx-chips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 8px; }
+.sx-chip { background: #fff; border: 2px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.sx-chip b { display: block; font-family: var(--display); font-size: 1.1rem; }
+.sx-chip span { color: var(--muted); font-size: .95rem; }
+.sx-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; counter-reset: p; }
+.sx-step { text-align: center; }
+.sx-step::before { counter-increment: p; content: counter(p); display: grid; place-items: center; width: 52px; height: 52px; margin: 0 auto 12px; border-radius: 50%; color: #fff; font-family: var(--display); font-weight: 800; font-size: 1.3rem; background: linear-gradient(145deg, #1B2BD8, #D21DF0); }
+.sx-step b { display: block; font-family: var(--display); font-size: 1.05rem; }
+.sx-step span { color: var(--muted); font-size: .93rem; }
 .plan.unico { max-width: 520px; }
 .plan.unico .price { font-size: 1.9rem; }
-@media (max-width: 900px) { .plan.unico { max-width: none; } }
+@media (max-width: 980px) {
+  .sx-hero-g, .sx-grid, .sx-rev { grid-template-columns: 1fr; gap: 30px; }
+  .sx-rev .sx-text { order: 0; }
+  .sx-stage .sx-frame { transform: none; }
+  .sx-cards { grid-template-columns: repeat(2, 1fr); }
+  .sx-sec, .sx-chips { grid-template-columns: repeat(2, 1fr); }
+  .sx-steps { grid-template-columns: repeat(2, 1fr); }
+  .sx-row { padding: 56px 0; }
+  .plan.unico { max-width: none; }
+}
+@media (max-width: 560px) {
+  .sx-cards, .sx-sec, .sx-chips { grid-template-columns: 1fr; }
+}
 </style>
 </head>
 <body>
-<header class="top">
+<header class="top sx-hero">
   <div class="wrap">
     <nav class="nav" aria-label="Principal">
       <a class="brand" href="/"><img src="/assets/logo.png" alt="" width="34" height="34">Lexxo <span class="brand-sub">Sistemas</span></a>
       <div class="nav-links">
         <a class="hide-sm" href="/#sistemas">Sistemas</a>
-        <a class="hide-sm" href="#o-que-faz">O que faz</a>
+        <a class="hide-sm" href="#rotinas">O que faz</a>
         <a class="hide-sm" href="#contratacao">Contratação</a>
         <a class="btn btn-wa btn-sm" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20saber%20mais." target="_blank" rel="noopener">WhatsApp</a>
       </div>
     </nav>
     <p style="margin:0"><a class="voltar" href="/#sistemas">&larr; Todos os sistemas</a></p>
-    <div class="hero">
+    <div class="sx-hero-g">
       <div>
-        <p class="eyebrow">João Secretário Escolar · para redes e escolas</p>
-        <h1>A secretaria da escola em ordem, e a rede de ensino enxergando tudo.</h1>
-        <p class="lead">Matrículas, fichas dos estudantes, frequência, notas, boletins e documentos da escola num sistema só. Feito por um secretário escolar, para quem vive a rotina da secretaria. Abre no navegador, sem instalar nada.</p>
+        <p class="eyebrow">João Secretário Escolar · para escolas e redes</p>
+        <h1>A secretaria da escola organizada em um só lugar.</h1>
+        <p class="lead">Matrículas, fichas, frequência, notas, boletins e documentos no mesmo sistema, com painel para a rede de ensino. Feito por quem vive a rotina de uma secretaria escolar. Abre no navegador, no computador ou no celular.</p>
         <div class="ctas">
           <a class="btn btn-wa" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20solicitar%20uma%20proposta%20para%20a%20nossa%20rede%2Fescola." target="_blank" rel="noopener">Solicitar proposta</a>
           <a class="btn btn-line" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar demonstração</a>
           <a class="btn btn-line" href="https://escola.lexxosistemas.com.br">Entrar no sistema</a>
         </div>
-        <small>Atendimento pelo WhatsApp (43) 99937-1415.</small>
+        <div class="sx-selo"><span>Escolas públicas e particulares</span><span>Painel da SME / Matriz</span><span>LGPD</span></div>
+        <small>Atendimento pelo WhatsApp (43) 99937-1415 · telas de exemplo com dados fictícios</small>
       </div>
-      <div class="proc-stage" aria-hidden="true">
-        <div class="proc">
-          <span class="p-aviso">exemplo</span>
-          <div class="p-top"><span>FICHA DO ESTUDANTE</span><span class="p-tag">Matriculado</span></div>
-          <h3>Ana Beatriz Lima</h3>
-          <p class="p-sub">Escola Modelo · dados fictícios</p>
-          <div class="p-sep"></div>
-          <div class="p-row"><span>Turma</span><b>4º ano A</b></div>
-          <div class="p-row"><span>Turno</span><b>Manhã</b></div>
-          <div class="p-row"><span>Frequência</span><b>96%</b></div>
-          <div class="p-row"><span>Média do bimestre</span><b>8,4</b></div>
-          <div class="p-prazo">Situação: em andamento</div>
-        </div>
-      </div>
+      <div class="sx-stage"><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/secretario/img/painel-inicio.jpg" alt="Tela inicial do João Secretário Escolar, com números da escola e atalhos" width="1100" height="687" ></div></div>
     </div>
   </div>
 </header>
 
 <main>
-  <section id="o-que-faz">
+  <section class="sx-pain" id="rotinas">
     <div class="wrap">
-      <h2>O que o sistema faz pela secretaria</h2>
-      <p class="intro">Menos papel solto, menos planilha, menos retrabalho. Os dados do estudante são cadastrados uma vez e aparecem em todos os documentos.</p>
-      <div class="also">
-        <div><strong>Estudantes e famílias</strong><span>Ficha completa, responsáveis, documentos e foto, com importação de planilha e de PDF do SERE para não digitar tudo de novo.</span></div>
-        <div><strong>Professores e funcionários</strong><span>Cadastro, atuação, turmas e matérias, com a grade de horários e aviso de conflito.</span></div>
-        <div><strong>Turmas e matrículas</strong><span>Ocupação e vagas por turma, estudantes sem turma, fila de espera e rematrícula.</span></div>
-        <div><strong>Frequência</strong><span>Chamada por turma e folha mensal, com destaque para quem está abaixo da frequência mínima.</span></div>
-        <div><strong>Notas e boletins</strong><span>Lançamento por turma, matéria e período, recuperação e boletim individual ou da turma inteira, pronto para imprimir.</span></div>
-        <div><strong>Documentos prontos</strong><span>Requerimento de matrícula, declarações, certificados, ofícios, memorandos, atas e bilhetes, no modelo da sua escola, com logomarca e dados preenchidos.</span></div>
-        <div><strong>Boletim de Frequência (BF)</strong><span>O BF mensal dos servidores no formato da prefeitura, em Word, para conferir e enviar.</span></div>
-        <div><strong>Relatórios e listas</strong><span>Aniversariantes, cadastros incompletos, medidas e tamanhos de uniforme, listas para a entrega de boletins, tudo com impressão e PDF.</span></div>
-        <div><strong>Controle de materiais</strong><span>Estoque com entrada, baixa e pedido de compra, para saber o que há e o que falta.</span></div>
-        <div><strong>Perfis de acesso</strong><span>Secretaria, direção, pedagoga, professores e portaria: cada um vê e faz só o que o perfil permite.</span></div>
-        <div><strong>Histórico de atividades</strong><span>Fica registrado quem criou, alterou ou removeu cada informação. Nada é apagado por engano: o estudante vai para o arquivo morto.</span></div>
-        <div><strong>Pelo celular</strong><span>As telas se ajustam ao celular e ao tablet, para consultar e registrar de qualquer lugar.</span></div>
+      <h2>A rotina da secretaria, sem tanto aperto</h2>
+      <p class="intro">Quem trabalha numa secretaria conhece bem: papel espalhado, o mesmo dado digitado várias vezes e prazo curto. O sistema junta tudo e cadastra uma vez só.</p>
+      <div class="sx-cards">
+        <div class="sx-card"><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><h3>Papel e planilhas</h3><p>Fichas, listas e controles que ficavam espalhados em vários arquivos ficam num lugar só.</p></div>
+        <div class="sx-card"><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg></span><h3>Fim do retrabalho</h3><p>O dado do estudante é digitado uma vez e aparece em todos os documentos.</p></div>
+        <div class="sx-card"><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Prazos apertados</h3><p>Rematrícula, boletins, pedidos da Secretaria de Educação e prestação de contas com menos correria.</p></div>
+        <div class="sx-card"><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Dados sensíveis</h3><p>Cada pessoa vê só o que é do seu trabalho, com registro de tudo que foi feito.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="story">
-    <div class="wrap cols">
-      <blockquote>Feito por quem passa o dia numa secretaria escolar.</blockquote>
-      <div>
-        <p>O João Secretário Escolar nasceu da rotina real de uma escola municipal: o que a secretaria precisa emitir, conferir e entregar todo dia. Por isso os documentos e as telas seguem o que a escola e a rede de ensino já usam.</p>
-        <p>O suporte é direto, com quem conhece o sistema por dentro, pelo WhatsApp.</p>
+  
+
+  <section class="sx-row"><div class="wrap sx-grid sx-rev">
+  <div class="sx-text"><p class="sx-k">Estudantes e profissionais</p><h2>Ficha completa, sem digitar tudo de novo</h2><ul class="sx-list"><li>Família, endereço, saúde, saída e documentos numa ficha só</li><li>Importação de dados do SERE, por planilha ou PDF</li><li>Turmas, horários e vagas, com aviso de conflito na grade</li><li>Arquivo morto com consulta: ninguém é apagado por engano</li><li>Documentos guardados no Google Drive da própria escola</li></ul></div>
+  <div class="sx-vis"><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/secretario/img/ficha-estudante.jpg" alt="Ficha do estudante pronta para imprimir, com dados fictícios" width="1100" height="687" loading="lazy"></div></div></div></section>
+
+  <section class="sx-row sx-alt"><div class="wrap sx-grid">
+  <div class="sx-text"><p class="sx-k">Frequência, notas e boletins</p><h2>Do lançamento ao boletim impresso</h2><ul class="sx-list"><li>Chamada feita pelo professor, só nas suas turmas</li><li>Notas por matéria e período, com média mínima da escola</li><li>Boletins prontos para consultar e imprimir, por estudante ou por turma</li><li>Toda correção fica registrada: quem, quando, antes e depois</li></ul></div>
+  <div class="sx-vis"><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/secretario/img/frequencia.jpg" alt="Tela de chamada da turma, marcando as faltas" width="1100" height="687" loading="lazy"></div><div style="height:18px"></div><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/secretario/img/boletins.jpg" alt="Boletim com notas, média e situação do estudante" width="1100" height="687" loading="lazy"></div></div></div></section>
+
+  <section class="sx-row"><div class="wrap sx-grid sx-rev">
+  <div class="sx-text"><p class="sx-k">Documentos em poucos cliques</p><h2>O Word da escola, já preenchido</h2><ul class="sx-list"><li>Declarações, certificados, ofícios, memorandos e atas</li><li>Modelos padrão da SEED já instalados</li><li>A escola pode trocar pelo seu próprio modelo em Word</li><li>O sistema preenche com os dados do estudante</li></ul></div>
+  <div class="sx-vis"><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/secretario/img/declaracoes.jpg" alt="Tela de declarações, que gera o documento em Word" width="1100" height="687" loading="lazy"></div></div></div></section>
+
+  <section class="sx-row sx-alt"><div class="wrap sx-grid">
+  <div class="sx-text"><p class="sx-k">Rematrícula e virada do ano</p><h2>Planeje o próximo ano com calma</h2><ul class="sx-list"><li>Monte as turmas do próximo ano e as vagas</li><li>Registre as rematrículas durante o período</li><li>Vire o ano: quem rematriculou entra nas novas turmas e os demais vão ao arquivo morto</li><li>Turmas e listas do ano anterior continuam guardadas</li></ul></div>
+  <div class="sx-vis"><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/secretario/img/ano-letivo.jpg" alt="Tela do ano letivo, com planejamento das turmas do próximo ano" width="1100" height="687" loading="lazy"></div></div></div></section>
+
+  <section class="sx-row"><div class="wrap sx-grid sx-rev">
+  <div class="sx-text"><p class="sx-k">Administração da escola</p><h2>Ponto, estoque e documentos oficiais</h2><ul class="sx-list"><li>Folha de ponto e Boletim de Frequência (BF) dos servidores no formato da prefeitura</li><li>Controle de materiais com alerta de mínimo e pedido pronto</li><li>Patrimônio com tombamento, locais, transferência e inventário</li><li>Prestação de contas para escolas públicas</li></ul></div>
+  <div class="sx-vis"><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/secretario/img/estoque.jpg" alt="Controle de estoque de materiais com entradas, baixas e pedido" width="1100" height="687" loading="lazy"></div></div></div></section>
+
+  <section class="sx-row sx-alt"><div class="wrap sx-grid">
+  <div class="sx-text"><p class="sx-k">Portaria no celular</p><h2>A inspetora com tudo na mão</h2><ul class="sx-list"><li>Busca o estudante e vê a turma, a saída e a alergia</li><li>Botões de WhatsApp e de ligação para a família</li><li>Avisa a Secretaria na hora, com prioridade</li><li>Recebe os recados da Secretaria</li></ul></div>
+  <div class="sx-vis"><div class="sx-phones"><div class="sx-phone"><img src="/secretario/img/portaria-celular.jpg" alt="Tela da portaria no celular, com busca de estudante e lista de turmas" width="390" height="844" loading="lazy"></div><div class="sx-phone sx-p2"><img src="/secretario/img/portaria-estudante.jpg" alt="Tela do estudante aberta no celular, com alergia e botões de WhatsApp e ligação" width="390" height="844" loading="lazy"></div></div></div></div></section>
+
+  <section class="sx-row"><div class="wrap sx-grid sx-rev">
+  <div class="sx-text"><p class="sx-k">Painel da rede</p><h2>SME ou Matriz acompanhando as escolas</h2><ul class="sx-list"><li>Todas as escolas da rede num painel</li><li>Consulta de estudantes, professores, turmas e fila de espera</li><li>Lista de estudantes com alergia, para a merenda</li><li>Pedidos, merenda e compras do mês organizados por escola</li><li>Só consulta, e só depois que a escola autorizar: todo acesso fica registrado</li></ul></div>
+  <div class="sx-vis"><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/secretario/img/rede-painel.jpg" alt="Painel da Secretaria Municipal de Educação com todas as escolas da rede" width="1100" height="687" loading="lazy"></div></div></div></section>
+
+  <section class="sx-row sx-alt"><div class="wrap sx-grid">
+  <div class="sx-text"><p class="sx-k">Para escolas particulares</p><h2>Mensalidades e finanças da escola</h2><ul class="sx-list"><li>Mensalidades por competência, com baixa e recibo</li><li>Inadimplência à vista e cobrança por WhatsApp</li><li>Lançamentos, contas e caixas, com relatório anual</li><li>Módulo financeiro em evolução, ajustado ao uso das escolas</li></ul></div>
+  <div class="sx-vis"><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/secretario/img/mensalidades.jpg" alt="Tela de mensalidades de uma escola particular" width="1100" height="687" loading="lazy"></div></div></div></section>
+
+  <section class="sx-dark">
+    <div class="wrap">
+      <h2>Segurança e LGPD</h2>
+      <p class="intro">São dados de crianças e de famílias. Por isso a proteção faz parte do sistema, e não de um complemento.</p>
+      <div class="sx-sec">
+        <div><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><h3>Senhas protegidas</h3><p>Troca obrigatória no primeiro acesso e bloqueio após tentativas erradas.</p></div>
+        <div><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2.2.6 3.5 2.4 3.5 6"/></svg></span><h3>Cada um vê o que precisa</h3><p>Perfis de acesso ajustados pela Secretaria: sem acesso, consultar ou completo.</p></div>
+        <div><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 8v5l3 2"/></svg></span><h3>Histórico de atividades</h3><p>Fica registrado quem fez o quê, quando e de onde.</p></div>
+        <div><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.5-9A6 6 0 0 1 18 9.5 4 4 0 0 1 17.5 18z"/></svg></span><h3>Cópias de segurança</h3><p>Backup automático dos dados da escola.</p></div>
+        <div><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg></span><h3>Escolas separadas</h3><p>Cada escola enxerga apenas os seus próprios dados.</p></div>
+        <div><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/></svg></span><h3>Termos e privacidade</h3><p>A escola aceita os termos de uso e a política de privacidade. A escola é a controladora dos dados e a Lexxo, a operadora.</p></div>
       </div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
-      <h2>Painel para a rede de ensino</h2>
-      <p class="intro">Para a Secretaria Municipal de Educação, ou para a matriz de um grupo de escolas particulares, há um painel próprio de consulta.</p>
-      <div class="also">
-        <div><strong>Todas as escolas num lugar</strong><span>Resumo de cada escola, estudantes, turmas, professores e funcionários, com impressão e PDF.</span></div>
-        <div><strong>Só o que a escola autorizar</strong><span>A rede enxerga os dados de uma escola somente depois que a própria escola der a autorização, e ela pode retirá-la quando quiser.</span></div>
-        <div><strong>Fila de espera e encaminhamento</strong><span>A rede acompanha a fila de vagas e emite a carta de encaminhamento para o responsável fazer a matrícula.</span></div>
-        <div><strong>Registro de acessos</strong><span>Todo acesso da rede aos dados fica registrado, e a escola vê quem consultou, imprimiu ou baixou.</span></div>
+      <h2>Cada pessoa vê só o que precisa</h2>
+      <p class="intro">A Secretaria ajusta, por perfil, o que cada pessoa acessa.</p>
+      <div class="sx-chips">
+        <div class="sx-chip"><b>Secretaria</b><span>Faz tudo e administra os usuários</span></div>
+        <div class="sx-chip"><b>Direção</b><span>Acompanha, decide e emite</span></div>
+        <div class="sx-chip"><b>Pedagogia</b><span>Frequência, notas e boletins</span></div>
+        <div class="sx-chip"><b>Professor</b><span>Só as suas turmas</span></div>
+        <div class="sx-chip"><b>Inspetor</b><span>Portaria, no celular</span></div>
+        <div class="sx-chip"><b>Financeiro</b><span>Contas e mensalidades</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sx-alt" style="background:#fff">
+    <div class="wrap">
+      <h2>Como começar</h2>
+      <p class="intro">Do primeiro contato ao uso no dia a dia, a Lexxo acompanha cada etapa.</p>
+      <div class="sx-steps">
+        <div class="sx-step"><b>Cadastro da escola</b><span>A Lexxo cria a escola e a Secretaria.</span></div>
+        <div class="sx-step"><b>Dados iniciais</b><span>Importação do SERE e conferência.</span></div>
+        <div class="sx-step"><b>Equipe</b><span>Usuários, perfis e permissões.</span></div>
+        <div class="sx-step"><b>Treinamento</b><span>Prática com dados de demonstração.</span></div>
+        <div class="sx-step"><b>Uso no dia a dia</b><span>Suporte direto pelo WhatsApp.</span></div>
       </div>
     </div>
   </section>
@@ -147,7 +232,7 @@
             <li>Painel da rede, quando houver mais de uma escola</li>
           </ul>
           <a class="btn btn-blue" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20solicitar%20uma%20proposta%20para%20a%20nossa%20rede%2Fescola." target="_blank" rel="noopener">Solicitar proposta</a>
-          <p class="note" style="margin-top:14px"><a href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener">Ou agende uma demonstração</a>, por chamada de vídeo.</p>
+          <p class="note" style="margin-top:14px"><a href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener">Ou agende uma demonstração</a>, por chamada de vídeo, com uma escola de exemplo.</p>
         </article>
       </div>
       <p class="note">O sistema organiza e imprime os documentos da secretaria, mas não substitui os sistemas oficiais do governo, como o SERE. A conferência dos dados continua sendo responsabilidade da escola. A contratação por órgão público segue o processo formal do município.</p>
@@ -160,7 +245,7 @@
       <p class="intro">As dúvidas mais comuns de quem está conhecendo o João Secretário Escolar.</p>
       <details><summary>Preciso instalar alguma coisa?</summary><p>Não. O sistema abre no navegador, no computador ou no celular. A equipe de implantação deixa a escola pronta e entrega o acesso à secretaria.</p></details>
       <details><summary>Dá para trazer os dados que a escola já tem?</summary><p>Sim. Os estudantes podem ser importados de planilha ou do PDF do SERE, e o sistema mostra o que vai mudar antes de gravar, sem sobrescrever nada sem você escolher.</p></details>
-      <details><summary>Os dados das crianças ficam protegidos?</summary><p>O acesso exige login, cada perfil vê só o que pode, e tudo fica registrado no histórico. A escola aceita termos de uso com a parte de LGPD, e os dados ficam em servidor no Brasil. Detalhes na proposta.</p></details>
+      <details><summary>Os dados das crianças ficam protegidos?</summary><p>O acesso exige login, cada perfil vê só o que pode, e tudo fica registrado no histórico. A escola aceita termos de uso com a parte de LGPD. Os detalhes seguem na proposta.</p></details>
       <details><summary>A Secretaria de Educação consegue acompanhar as escolas?</summary><p>Sim, pelo painel da rede, somente nas escolas que autorizarem o acesso, com registro de cada consulta.</p></details>
       <details><summary>Funciona para escola particular?</summary><p>Sim. Além da secretaria, há um módulo financeiro para a escola particular, e a matriz pode acompanhar as escolas do grupo.</p></details>
       <details><summary>E o suporte?</summary><p>É feito pelo WhatsApp (43) 99937-1415, por quem desenvolveu e usa o sistema.</p></details>
@@ -170,11 +255,11 @@
 
   <section class="contact">
     <div class="wrap">
-      <h2>Quer ver o sistema funcionando?</h2>
-      <p>Chame no WhatsApp e marque uma demonstração por chamada de vídeo, com uma escola de exemplo.</p>
+      <h2>Vamos conhecer na prática?</h2>
+      <p>Agende uma demonstração por chamada de vídeo, com uma escola de exemplo e nomes inventados.</p>
       <div class="ctas">
         <a class="btn btn-wa" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar demonstração</a>
-        <a class="btn btn-line" href="https://instagram.com/lexxosistemas" target="_blank" rel="noopener">Instagram @lexxosistemas</a>
+        <a class="btn btn-line" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20solicitar%20uma%20proposta%20para%20a%20nossa%20rede%2Fescola." target="_blank" rel="noopener">Solicitar proposta</a>
       </div>
     </div>
   </section>
