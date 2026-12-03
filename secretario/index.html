@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>João Secretário Escolar — sistema de gestão para secretarias escolares</title>
+<meta name="description" content="João Secretário Escolar: matrículas, fichas, frequência, notas, boletins, documentos e painel da rede de ensino num só sistema, feito por um secretário escolar. Para prefeituras, redes e escolas.">
+<meta name="theme-color" content="#070B2E">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="canonical" href="https://lexxosistemas.com.br/secretario/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Lexxo Sistemas">
+<meta property="og:title" content="João Secretário Escolar — gestão para secretarias escolares">
+<meta property="og:description" content="Matrículas, fichas, frequência, notas, boletins e documentos da escola num só sistema, feito por quem trabalha numa secretaria escolar.">
+<meta property="og:url" content="https://lexxosistemas.com.br/secretario/">
+<meta property="og:image" content="https://lexxosistemas.com.br/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+/* Cartão de exemplo do hero (dados fictícios) */
+.proc { position: relative; width: min(360px, 100%); background: #fff; color: var(--ink); border-radius: 18px; padding: 22px 22px 24px; box-shadow: 0 24px 50px rgba(0,0,0,.45); transform: rotate(-2deg); }
+.proc .p-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-family: var(--mono); font-size: .8rem; color: var(--muted); }
+.proc .p-tag { background: #E4E9FF; color: var(--blue); font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+.proc h3 { font-family: var(--display); font-size: 1.25rem; line-height: 1.15; margin: 12px 0 2px; }
+.proc .p-sub { color: var(--muted); font-size: .92rem; margin: 0 0 14px; }
+.proc .p-sep { border-top: 1px solid var(--line); margin: 12px 0; }
+.proc .p-row { display: flex; justify-content: space-between; gap: 12px; font-size: .95rem; margin: 6px 0; }
+.proc .p-row span:first-child { color: var(--muted); }
+.proc .p-row b { text-align: right; }
+.proc .p-prazo { margin-top: 14px; border: 2px solid #1B9B4B; color: #0B6B2E; border-radius: 12px; padding: 8px 12px; font-weight: 700; font-size: .95rem; }
+.proc .p-aviso { position: absolute; right: -10px; top: -14px; background: var(--cyan); color: var(--navy); font-family: var(--mono); font-weight: 600; font-size: .75rem; padding: 4px 10px; border-radius: 999px; transform: rotate(4deg); }
+.proc-stage { position: relative; display: flex; justify-content: center; }
+.proc-stage::before { content: ""; position: absolute; inset: 8% 6%; background: radial-gradient(closest-side, rgba(11,59,245,.55), rgba(210,29,240,.25) 60%, transparent); filter: blur(30px); }
+.plan.unico { max-width: 520px; }
+.plan.unico .price { font-size: 1.9rem; }
+@media (max-width: 900px) { .plan.unico { max-width: none; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <nav class="nav" aria-label="Principal">
+      <a class="brand" href="/"><img src="/assets/logo.png" alt="" width="34" height="34">Lexxo <span class="brand-sub">Sistemas</span></a>
+      <div class="nav-links">
+        <a class="hide-sm" href="/#sistemas">Sistemas</a>
+        <a class="hide-sm" href="#o-que-faz">O que faz</a>
+        <a class="hide-sm" href="#contratacao">Contratação</a>
+        <a class="btn btn-wa btn-sm" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20saber%20mais." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </nav>
+    <p style="margin:0"><a class="voltar" href="/#sistemas">&larr; Todos os sistemas</a></p>
+    <div class="hero">
+      <div>
+        <p class="eyebrow">João Secretário Escolar · para redes e escolas</p>
+        <h1>A secretaria da escola em ordem, e a rede de ensino enxergando tudo.</h1>
+        <p class="lead">Matrículas, fichas dos estudantes, frequência, notas, boletins e documentos da escola num sistema só. Feito por um secretário escolar, para quem vive a rotina da secretaria. Abre no navegador, sem instalar nada.</p>
+        <div class="ctas">
+          <a class="btn btn-wa" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20solicitar%20uma%20proposta%20para%20a%20nossa%20rede%2Fescola." target="_blank" rel="noopener">Solicitar proposta</a>
+          <a class="btn btn-line" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar demonstração</a>
+          <a class="btn btn-line" href="https://escola.lexxosistemas.com.br">Entrar no sistema</a>
+        </div>
+        <small>Atendimento pelo WhatsApp (43) 99937-1415.</small>
+      </div>
+      <div class="proc-stage" aria-hidden="true">
+        <div class="proc">
+          <span class="p-aviso">exemplo</span>
+          <div class="p-top"><span>FICHA DO ESTUDANTE</span><span class="p-tag">Matriculado</span></div>
+          <h3>Ana Beatriz Lima</h3>
+          <p class="p-sub">Escola Modelo · dados fictícios</p>
+          <div class="p-sep"></div>
+          <div class="p-row"><span>Turma</span><b>4º ano A</b></div>
+          <div class="p-row"><span>Turno</span><b>Manhã</b></div>
+          <div class="p-row"><span>Frequência</span><b>96%</b></div>
+          <div class="p-row"><span>Média do bimestre</span><b>8,4</b></div>
+          <div class="p-prazo">Situação: em andamento</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="o-que-faz">
+    <div class="wrap">
+      <h2>O que o sistema faz pela secretaria</h2>
+      <p class="intro">Menos papel solto, menos planilha, menos retrabalho. Os dados do estudante são cadastrados uma vez e aparecem em todos os documentos.</p>
+      <div class="also">
+        <div><strong>Estudantes e famílias</strong><span>Ficha completa, responsáveis, documentos e foto, com importação de planilha e de PDF do SERE para não digitar tudo de novo.</span></div>
+        <div><strong>Professores e funcionários</strong><span>Cadastro, atuação, turmas e matérias, com a grade de horários e aviso de conflito.</span></div>
+        <div><strong>Turmas e matrículas</strong><span>Ocupação e vagas por turma, estudantes sem turma, fila de espera e rematrícula.</span></div>
+        <div><strong>Frequência</strong><span>Chamada por turma e folha mensal, com destaque para quem está abaixo da frequência mínima.</span></div>
+        <div><strong>Notas e boletins</strong><span>Lançamento por turma, matéria e período, recuperação e boletim individual ou da turma inteira, pronto para imprimir.</span></div>
+        <div><strong>Documentos prontos</strong><span>Requerimento de matrícula, declarações, certificados, ofícios, memorandos, atas e bilhetes, no modelo da sua escola, com logomarca e dados preenchidos.</span></div>
+        <div><strong>Boletim de Frequência (BF)</strong><span>O BF mensal dos servidores no formato da prefeitura, em Word, para conferir e enviar.</span></div>
+        <div><strong>Relatórios e listas</strong><span>Aniversariantes, cadastros incompletos, medidas e tamanhos de uniforme, listas para a entrega de boletins, tudo com impressão e PDF.</span></div>
+        <div><strong>Controle de materiais</strong><span>Estoque com entrada, baixa e pedido de compra, para saber o que há e o que falta.</span></div>
+        <div><strong>Perfis de acesso</strong><span>Secretaria, direção, pedagoga, professores e portaria: cada um vê e faz só o que o perfil permite.</span></div>
+        <div><strong>Histórico de atividades</strong><span>Fica registrado quem criou, alterou ou removeu cada informação. Nada é apagado por engano: o estudante vai para o arquivo morto.</span></div>
+        <div><strong>Pelo celular</strong><span>As telas se ajustam ao celular e ao tablet, para consultar e registrar de qualquer lugar.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story">
+    <div class="wrap cols">
+      <blockquote>Feito por quem passa o dia numa secretaria escolar.</blockquote>
+      <div>
+        <p>O João Secretário Escolar nasceu da rotina real de uma escola municipal: o que a secretaria precisa emitir, conferir e entregar todo dia. Por isso os documentos e as telas seguem o que a escola e a rede de ensino já usam.</p>
+        <p>O suporte é direto, com quem conhece o sistema por dentro, pelo WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Painel para a rede de ensino</h2>
+      <p class="intro">Para a Secretaria Municipal de Educação, ou para a matriz de um grupo de escolas particulares, há um painel próprio de consulta.</p>
+      <div class="also">
+        <div><strong>Todas as escolas num lugar</strong><span>Resumo de cada escola, estudantes, turmas, professores e funcionários, com impressão e PDF.</span></div>
+        <div><strong>Só o que a escola autorizar</strong><span>A rede enxerga os dados de uma escola somente depois que a própria escola der a autorização, e ela pode retirá-la quando quiser.</span></div>
+        <div><strong>Fila de espera e encaminhamento</strong><span>A rede acompanha a fila de vagas e emite a carta de encaminhamento para o responsável fazer a matrícula.</span></div>
+        <div><strong>Registro de acessos</strong><span>Todo acesso da rede aos dados fica registrado, e a escola vê quem consultou, imprimiu ou baixou.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contratacao">
+    <div class="wrap">
+      <h2>Como contratar</h2>
+      <p class="intro">O João Secretário Escolar é contratado por rede ou escola, e não por assinatura de cartão. O valor depende do tamanho da estrutura, por isso a gente conversa e envia uma proposta.</p>
+      <div class="plans">
+        <article class="plan featured unico">
+          <h3>Proposta sob consulta</h3>
+          <p class="for">Para prefeituras, redes de ensino e escolas.</p>
+          <div class="price">Valor sob consulta</div>
+          <p class="year">Adesão e suporte mensal conforme o número de escolas e o porte de cada uma.</p>
+          <ul>
+            <li>Implantação: instalação da escola, cadastro inicial e importação dos dados</li>
+            <li>Treinamento da equipe da secretaria</li>
+            <li>Suporte mensal pelo WhatsApp</li>
+            <li>Atualizações do sistema</li>
+            <li>Cópias de segurança automáticas</li>
+            <li>Painel da rede, quando houver mais de uma escola</li>
+          </ul>
+          <a class="btn btn-blue" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20solicitar%20uma%20proposta%20para%20a%20nossa%20rede%2Fescola." target="_blank" rel="noopener">Solicitar proposta</a>
+          <p class="note" style="margin-top:14px"><a href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener">Ou agende uma demonstração</a>, por chamada de vídeo.</p>
+        </article>
+      </div>
+      <p class="note">O sistema organiza e imprime os documentos da secretaria, mas não substitui os sistemas oficiais do governo, como o SERE. A conferência dos dados continua sendo responsabilidade da escola. A contratação por órgão público segue o processo formal do município.</p>
+    </div>
+  </section>
+
+  <section class="light">
+    <div class="wrap faq">
+      <h2>Perguntas frequentes</h2>
+      <p class="intro">As dúvidas mais comuns de quem está conhecendo o João Secretário Escolar.</p>
+      <details><summary>Preciso instalar alguma coisa?</summary><p>Não. O sistema abre no navegador, no computador ou no celular. A equipe de implantação deixa a escola pronta e entrega o acesso à secretaria.</p></details>
+      <details><summary>Dá para trazer os dados que a escola já tem?</summary><p>Sim. Os estudantes podem ser importados de planilha ou do PDF do SERE, e o sistema mostra o que vai mudar antes de gravar, sem sobrescrever nada sem você escolher.</p></details>
+      <details><summary>Os dados das crianças ficam protegidos?</summary><p>O acesso exige login, cada perfil vê só o que pode, e tudo fica registrado no histórico. A escola aceita termos de uso com a parte de LGPD, e os dados ficam em servidor no Brasil. Detalhes na proposta.</p></details>
+      <details><summary>A Secretaria de Educação consegue acompanhar as escolas?</summary><p>Sim, pelo painel da rede, somente nas escolas que autorizarem o acesso, com registro de cada consulta.</p></details>
+      <details><summary>Funciona para escola particular?</summary><p>Sim. Além da secretaria, há um módulo financeiro para a escola particular, e a matriz pode acompanhar as escolas do grupo.</p></details>
+      <details><summary>E o suporte?</summary><p>É feito pelo WhatsApp (43) 99937-1415, por quem desenvolveu e usa o sistema.</p></details>
+      <details><summary>Quem está por trás do sistema?</summary><p>A Lexxo Sistemas, de Cambará, Paraná. O sistema é desenvolvido por um secretário escolar, a partir do trabalho do dia a dia numa escola municipal.</p></details>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="wrap">
+      <h2>Quer ver o sistema funcionando?</h2>
+      <p>Chame no WhatsApp e marque uma demonstração por chamada de vídeo, com uma escola de exemplo.</p>
+      <div class="ctas">
+        <a class="btn btn-wa" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Jo%C3%A3o%20Secret%C3%A1rio%20Escolar%20no%20site%20da%20Lexxo%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar demonstração</a>
+        <a class="btn btn-line" href="https://instagram.com/lexxosistemas" target="_blank" rel="noopener">Instagram @lexxosistemas</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Lexxo Sistemas</h4>
+        <p>Sistemas e aplicativos para o seu negócio funcionar melhor, prontos para usar ou feitos sob medida.</p>
+      </div>
+      <div>
+        <h4>Sistemas</h4>
+        <ul>
+          <li><a href="/food/">Lexxo Food</a></li>
+          <li><a href="/studio/">Lexxo Studio</a></li>
+          <li><a href="/secretario/">João Secretário Escolar</a></li>
+          <li><a href="/iuris/">Iuris</a></li>
+          <li><a href="/pdf/">Lexxo PDF Extract (grátis)</a></li>
+          <li><a href="/#sistemas">Oficina OS (em breve)</a></li>
+          <li><a href="/sob-medida/">Sob medida</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Lexxo%20Sistemas%20e%20quero%20saber%20mais." target="_blank" rel="noopener">WhatsApp (43) 99937-1415</a></li>
+          <li><a href="https://instagram.com/lexxosistemas" target="_blank" rel="noopener">Instagram @lexxosistemas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Informações</h4>
+        <ul>
+          <li><a href="/iuris/termos/">Termos do Iuris e LGPD</a></li>
+          <li><a href="/termos/">Termos de uso (Studio)</a></li>
+          <li><a href="/privacidade/">Privacidade</a></li>
+          <li><a href="/reembolso/">Reembolso (7 dias)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fim"><span>&copy; 2026 Lexxo Sistemas. Cambará, Paraná.</span><span>João Secretário Escolar, Lexxo Food, Lexxo Studio, Iuris e Lexxo PDF Extract são produtos da Lexxo Sistemas.</span></div>
+  </div>
+</footer>
+</body>
+</html>

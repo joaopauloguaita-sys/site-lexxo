@@ -292,3 +292,7 @@ footer.rodape .fim { border-top: 1px solid rgba(255,255,255,.12); margin-top: 28
 .badge.free { background: #FFF1BF; color: #7A5600; }
 .launcher .tile:last-child:nth-child(odd) { grid-column: 1 / -1; aspect-ratio: auto; min-height: 92px; }
 .cards .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* João Secretário Escolar: carro-chefe */
+.badge.flag { background: #1B2BD8; color: #fff; }
+.card.flagship { border-color: #B9C4F5; background: linear-gradient(180deg, #F4F6FF, #fff 55%); grid-column: 1 / -1; }
