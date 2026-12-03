@@ -105,3 +105,9 @@ body.st .hero { grid-template-columns: .85fr 1.15fr; gap: 28px; }
 body.st .hero h1 { font-size: clamp(2rem, 4.2vw, 3.2rem); }
 @media (max-width: 960px) { body.st .hero { grid-template-columns: 1fr; } }
 body.st .fig.grande { margin-bottom: 44px; }
+/* Vídeo */
+body.st .vitrine { background: radial-gradient(900px 460px at 50% 0%, rgba(123,92,255,.22), transparent 65%), radial-gradient(700px 400px at 90% 100%, rgba(255,43,214,.16), transparent 62%), #050509; border-bottom: 1px solid var(--line); }
+body.st .vitrine .eyebrow { color: var(--neo2); }
+body.st .player-3d::before { background: radial-gradient(closest-side, rgba(123,92,255,.5), rgba(255,43,214,.26) 62%, transparent 78%); }
+body.st .player { background: #000; border: 1px solid rgba(160,150,255,.6); box-shadow: 0 1px 0 rgba(255,255,255,.3) inset, 0 12px 0 #17123A, 0 50px 70px -16px rgba(0,0,0,.95), 0 0 50px rgba(123,92,255,.3); }
+body.st .player video { background: #000; }

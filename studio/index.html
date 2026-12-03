@@ -76,6 +76,23 @@
 </div>
 
 <main>
+  <section class="vitrine" id="video">
+    <div class="wrap">
+      <p class="eyebrow">Veja funcionando</p>
+      <h2>Conheça o Lexxo Studio em pouco mais de 1 minuto</h2>
+      <p class="intro">A mesa de som, o equalizador, o player e o editor de vídeo, por dentro.</p>
+      <div class="player-3d">
+        <div class="player" data-player>
+          <video preload="none" playsinline controls controlslist="nodownload" poster="/studio/video/capa.jpg" aria-label="Apresentação do Lexxo Studio"><source src="/studio/video/apresentacao.mp4" type="video/mp4"></video>
+          <img class="capa" src="/studio/video/capa.jpg" alt="" width="1280" height="720">
+          <div class="shade"></div>
+          <button class="play" type="button" aria-label="Assistir à apresentação"></button>
+          <div class="rotulo">Assistir à apresentação · 1min13</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="recursos">
     <div class="wrap">
       <h2>Tudo o que o Lexxo Studio faz</h2>
@@ -260,6 +277,12 @@
   </section>
 </main>
 
+<script>
+(function(){document.querySelectorAll('[data-player]').forEach(function(b){var v=b.querySelector('video');
+function go(e){if(b.classList.contains('on'))return;e.preventDefault();b.classList.add('on');v.play();}
+b.addEventListener('click',go);b.querySelector('.play').addEventListener('click',go);
+v.addEventListener('ended',function(){b.classList.remove('on');v.currentTime=0;});});})();
+</script>
 <script src="/studio/vendor/qrcode.js"></script>
 <script src="/studio/compra.js"></script>
 <script src="/studio/galeria.js"></script>
