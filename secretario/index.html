@@ -88,6 +88,52 @@
 @media (max-width: 560px) {
   .sx-cards, .sx-sec, .sx-chips { grid-template-columns: 1fr; }
 }
+
+/* ===== Imagens em 3D com destaque ===== */
+.sx-vis { position: relative; perspective: 1600px; }
+.sx-vis::before { content: ""; position: absolute; inset: 4% -4%; z-index: 0; background: radial-gradient(closest-side, rgba(11,59,245,.32), rgba(210,29,240,.18) 60%, transparent 75%); filter: blur(30px); }
+.sx-frame { position: relative; z-index: 1; border-radius: 16px; background: linear-gradient(160deg, #2A3170, #0E1440 40%); padding: 0; }
+.sx-vis .sx-frame, .sx-stage .sx-frame { transform-style: preserve-3d; transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s ease; cursor: zoom-in;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 1px 0 rgba(255,255,255,.35) inset, 0 8px 0 #0A0F36, 0 10px 0 rgba(255,255,255,.06), 0 40px 60px -14px rgba(11,20,120,.55), 0 70px 90px -30px rgba(210,29,240,.28);
+  -webkit-box-reflect: below 6px linear-gradient(transparent 78%, rgba(255,255,255,.16)); }
+.sx-vis .sx-frame { transform: rotateY(-9deg) rotateX(3deg) rotateZ(.4deg); }
+.sx-rev .sx-vis .sx-frame { transform: rotateY(9deg) rotateX(3deg) rotateZ(-.4deg); }
+.sx-vis .sx-frame:hover, .sx-stage .sx-frame:hover { transform: rotateY(0) rotateX(0) translateY(-8px) scale(1.03); box-shadow: 0 0 0 1px rgba(255,255,255,.2), 0 1px 0 rgba(255,255,255,.4) inset, 0 12px 0 #0A0F36, 0 50px 70px -14px rgba(11,20,120,.6), 0 80px 100px -30px rgba(210,29,240,.35); }
+.sx-frame::after { content: ""; position: absolute; inset: 0; border-radius: 16px; pointer-events: none; background: linear-gradient(115deg, rgba(255,255,255,.16) 0%, rgba(255,255,255,.04) 28%, transparent 42%, transparent 100%); }
+.sx-frame .sx-bar { background: linear-gradient(180deg, #2B3377, #161C52); border-bottom: 1px solid rgba(255,255,255,.08); }
+.sx-bar i:nth-child(1) { background: #FF6B6B; } .sx-bar i:nth-child(2) { background: #FFD166; } .sx-bar i:nth-child(3) { background: #4ADE80; }
+.sx-vis .sx-frame + div + .sx-frame { margin-left: 34px; margin-top: 6px; }
+.sx-alt { background: linear-gradient(180deg, #fff, #F1F4FF); }
+.sx-row:not(.sx-alt) { background: radial-gradient(700px 420px at 90% 30%, rgba(11,59,245,.07), transparent 65%); }
+.sx-alt .sx-vis::before { background: radial-gradient(closest-side, rgba(210,29,240,.26), rgba(11,59,245,.16) 62%, transparent 76%); }
+
+/* Celulares */
+.sx-phones { perspective: 1400px; position: relative; }
+.sx-phones::before { content: ""; position: absolute; inset: 0 8%; background: radial-gradient(closest-side, rgba(11,59,245,.3), rgba(210,29,240,.18) 60%, transparent 76%); filter: blur(28px); z-index: 0; }
+.sx-phone { position: relative; z-index: 1; padding: 9px; border-radius: 34px; cursor: zoom-in; transition: transform .45s cubic-bezier(.2,.7,.2,1);
+  background: linear-gradient(145deg, #4A5390, #10163F 45%, #2A3170);
+  box-shadow: 0 0 0 1px rgba(255,255,255,.2), inset 0 1px 0 rgba(255,255,255,.4), 0 8px 0 #0A0F36, 0 40px 50px -12px rgba(11,20,120,.55);
+  transform: rotateY(14deg) rotateX(3deg); -webkit-box-reflect: below 6px linear-gradient(transparent 80%, rgba(255,255,255,.14)); }
+.sx-phone::before { content: ""; position: absolute; top: 14px; left: 50%; transform: translateX(-50%); width: 34%; height: 7px; border-radius: 9px; background: #05071E; z-index: 2; opacity: .85; }
+.sx-phone::after { content: ""; position: absolute; inset: 0; border-radius: 34px; pointer-events: none; background: linear-gradient(120deg, rgba(255,255,255,.2), transparent 38%); }
+.sx-phone.sx-p2 { transform: rotateY(-14deg) rotateX(3deg); margin-top: 46px; }
+.sx-phone:hover { transform: rotateY(0) translateY(-10px) scale(1.04); }
+.sx-phone img { border-radius: 26px; }
+
+/* Ampliar imagem ao clicar */
+.sx-zoom { position: fixed; inset: 0; z-index: 99; background: rgba(5,8,36,.88); backdrop-filter: blur(8px); display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out; }
+.sx-zoom.on { display: flex; }
+.sx-zoom img { max-width: min(1200px, 96vw); max-height: 90vh; border-radius: 14px; box-shadow: 0 40px 90px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.2); }
+.sx-zoom span { position: absolute; top: 18px; right: 24px; color: #fff; font-size: 2rem; line-height: 1; }
+@media (max-width: 980px) {
+  .sx-vis .sx-frame, .sx-rev .sx-vis .sx-frame { transform: rotateY(-4deg) rotateX(2deg); }
+  .sx-vis .sx-frame + div + .sx-frame { margin-left: 14px; }
+}
+@media (max-width: 560px) {
+  .sx-phone, .sx-phone.sx-p2 { transform: none; }
+  .sx-vis .sx-frame, .sx-rev .sx-vis .sx-frame { transform: none; -webkit-box-reflect: unset; }
+}
+@media (prefers-reduced-motion: reduce) { .sx-frame, .sx-phone { transition: none !important; } }
 </style>
 </head>
 <body>
@@ -304,5 +350,12 @@
     <div class="fim"><span>&copy; 2026 Lexxo Sistemas. Cambará, Paraná.</span><span>João, Secretário Escolar, Lexxo Food, Lexxo Studio, Iuris e Lexxo PDF Extract são produtos da Lexxo Sistemas.</span></div>
   </div>
 </footer>
+<div class="sx-zoom" id="sxZoom" role="dialog" aria-label="Imagem ampliada"><span aria-hidden="true">&times;</span><img alt=""></div>
+<script>
+(function(){var z=document.getElementById('sxZoom'),im=z.querySelector('img');
+document.querySelectorAll('.sx-frame img,.sx-phone img').forEach(function(i){i.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;z.classList.add('on');});});
+z.addEventListener('click',function(){z.classList.remove('on');});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')z.classList.remove('on');});})();
+</script>
 </body>
 </html>
