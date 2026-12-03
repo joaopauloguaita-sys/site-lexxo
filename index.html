@@ -58,6 +58,33 @@
 </header>
 
 <main>
+
+  <section class="vitrine" id="video">
+    <div class="wrap">
+      <p class="eyebrow">Veja funcionando</p>
+      <h2>Conheça o João, Secretário Escolar em menos de 2 minutos</h2>
+      <p class="intro">Uma apresentação rápida do sistema: o que ele faz, como é por dentro e como a escola ou a rede contrata.</p>
+      <div class="player-3d">
+        <div class="player" data-player>
+          <video preload="none" playsinline controls controlslist="nodownload" poster="/secretario/video/capa.jpg" aria-label="Apresentação do João, Secretário Escolar"><source src="/secretario/video/apresentacao.mp4" type="video/mp4"></video>
+          <img class="capa" src="/secretario/video/capa.jpg" alt="" width="1280" height="720" loading="lazy">
+          <div class="shade"></div>
+          <button class="play" type="button" aria-label="Assistir à apresentação"></button>
+          <div class="rotulo">Assistir à apresentação · 1min49</div>
+        </div>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-wa" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20v%C3%ADdeo%20do%20Jo%C3%A3o%2C%20Secret%C3%A1rio%20Escolar%20e%20quero%20solicitar%20uma%20proposta." target="_blank" rel="noopener">Solicitar proposta</a>
+        <a class="btn btn-outline-dark" href="/secretario/">Ver o sistema por dentro</a>
+      </div>
+    </div>
+  </section>
+<script>
+(function(){document.querySelectorAll('[data-player]').forEach(function(b){var v=b.querySelector('video');
+function go(e){if(b.classList.contains('on'))return;e.preventDefault();b.classList.add('on');v.play();}
+b.addEventListener('click',go);b.querySelector('.play').addEventListener('click',go);
+v.addEventListener('ended',function(){b.classList.remove('on');v.currentTime=0;});});})();
+</script>
   <section id="sistemas">
     <div class="wrap">
       <h2>Nossos sistemas</h2>

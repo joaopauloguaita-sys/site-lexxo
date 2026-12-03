@@ -391,3 +391,32 @@ footer.rodape .fim { border-top: 1px solid rgba(255,255,255,.12); margin-top: 28
 .tile.soon small { color: #E4E8FF; }
 .launcher { margin-bottom: 34px; }
 .card.soon { grid-column: 1 / -1; }
+
+/* ===== Vídeo de apresentação em destaque ===== */
+.vitrine { position: relative; padding: 76px 0 84px; background: radial-gradient(900px 460px at 50% 0%, rgba(11,59,245,.14), transparent 65%), radial-gradient(700px 400px at 90% 100%, rgba(210,29,240,.14), transparent 62%), linear-gradient(180deg, #EEF1FF, var(--paper)); text-align: center; overflow: hidden; }
+.vitrine .eyebrow { color: var(--blue); }
+.vitrine h2 { margin-bottom: 10px; }
+.vitrine .intro { margin: 0 auto 38px; }
+.player-3d { position: relative; max-width: 960px; margin: 0 auto; perspective: 1800px; }
+.player-3d::before { content: ""; position: absolute; inset: 6% -3% -6%; z-index: 0; background: radial-gradient(closest-side, rgba(11,59,245,.4), rgba(210,29,240,.24) 62%, transparent 78%); filter: blur(36px); }
+.player { position: relative; z-index: 1; aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; background: #0E1440; cursor: pointer; transform: rotateX(4deg); transform-origin: 50% 100%; transition: transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s ease;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.25), inset 0 1px 0 rgba(255,255,255,.4), 0 10px 0 #0A0F36, 0 14px 0 rgba(255,255,255,.05), 0 50px 80px -20px rgba(11,20,120,.6), 0 90px 110px -40px rgba(210,29,240,.35); }
+.player:hover, .player.on { transform: rotateX(0) translateY(-6px); }
+.player video { width: 100%; height: 100%; display: block; background: #0E1440; object-fit: cover; }
+.player .capa { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .35s ease; }
+.player::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, rgba(255,255,255,.14), transparent 32%); }
+.player .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,36,.05), rgba(5,8,36,.5)); transition: opacity .35s ease; }
+.player .play { position: absolute; z-index: 2; left: 50%; top: 50%; width: 104px; height: 104px; margin: -52px 0 0 -52px; border-radius: 50%; border: 1px solid rgba(255,255,255,.7); cursor: pointer; padding: 0;
+  background: linear-gradient(150deg, rgba(255,255,255,.55), rgba(255,255,255,.18)); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.9), inset 0 -10px 18px rgba(11,59,245,.25), 0 6px 0 rgba(20,24,100,.55), 0 24px 40px rgba(0,0,0,.45); transition: transform .2s ease, box-shadow .2s ease; }
+.player .play::before { content: ""; position: absolute; left: 50%; top: 50%; margin: -19px 0 0 -12px; border-style: solid; border-width: 19px 0 19px 32px; border-color: transparent transparent transparent #fff; filter: drop-shadow(0 3px 6px rgba(0,0,0,.4)); }
+.player:hover .play { transform: scale(1.1); }
+.player .play:active { transform: translateY(4px) scale(1.05); }
+.player .play::after { content: ""; position: absolute; inset: -10px; border-radius: 50%; border: 2px solid rgba(255,255,255,.55); animation: pulso 2.2s ease-out infinite; }
+@keyframes pulso { 0% { transform: scale(.9); opacity: .9; } 100% { transform: scale(1.35); opacity: 0; } }
+.player .rotulo { position: absolute; z-index: 2; left: 0; right: 0; bottom: 18px; color: #fff; font-family: var(--display); font-weight: 700; font-size: 1.1rem; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+.player.on .capa, .player.on .shade, .player.on .play, .player.on .rotulo { opacity: 0; pointer-events: none; }
+.player.on { cursor: default; }
+.vitrine .ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 44px; }
+@media (max-width: 560px) { .player .play { width: 78px; height: 78px; margin: -39px 0 0 -39px; } .player .play::before { margin: -14px 0 0 -9px; border-width: 14px 0 14px 24px; } .player { transform: none; border-radius: 16px; } }
+@media (prefers-reduced-motion: reduce) { .player .play::after { animation: none; } .player { transition: none; } }
