@@ -20,90 +20,76 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
-<style>
-/* Cartão de exemplo do hero (dados fictícios) */
-.proc { position: relative; width: min(360px, 100%); background: #fff; color: var(--ink); border-radius: 18px; padding: 22px 22px 24px; box-shadow: 0 24px 50px rgba(0,0,0,.45); transform: rotate(-2deg); }
-.proc .p-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-family: var(--mono); font-size: .8rem; color: var(--muted); }
-.proc .p-tag { background: #E4E9FF; color: var(--blue); font-weight: 600; padding: 3px 10px; border-radius: 999px; }
-.proc h3 { font-family: var(--display); font-size: 1.25rem; line-height: 1.15; margin: 12px 0 2px; }
-.proc .p-sub { color: var(--muted); font-size: .92rem; margin: 0 0 14px; }
-.proc .p-sep { border-top: 1px solid var(--line); margin: 12px 0; }
-.proc .p-row { display: flex; justify-content: space-between; gap: 12px; font-size: .95rem; margin: 6px 0; }
-.proc .p-row span:first-child { color: var(--muted); }
-.proc .p-row b { text-align: right; }
-.proc .p-prazo { margin-top: 14px; border: 2px solid #D21DF0; color: #8B0FA0; border-radius: 12px; padding: 8px 12px; font-weight: 700; font-size: .95rem; }
-.proc .p-aviso { position: absolute; right: -10px; top: -14px; background: var(--cyan); color: var(--navy); font-family: var(--mono); font-weight: 600; font-size: .75rem; padding: 4px 10px; border-radius: 999px; transform: rotate(4deg); }
-.proc-stage { position: relative; display: flex; justify-content: center; }
-.proc-stage::before { content: ""; position: absolute; inset: 8% 6%; background: radial-gradient(closest-side, rgba(11,59,245,.55), rgba(210,29,240,.25) 60%, transparent); filter: blur(30px); }
-.plan.unico { max-width: 460px; }
-@media (max-width: 900px) { .plan.unico { max-width: none; } }
-</style>
+<link rel="stylesheet" href="/iuris/iuris.css">
 </head>
-<body>
+<body class="iu">
 <header class="top">
   <div class="wrap">
     <nav class="nav" aria-label="Principal">
       <a class="brand" href="/"><img src="/assets/logo.png" alt="" width="34" height="34">Lexxo <span class="brand-sub">Sistemas</span></a>
       <div class="nav-links">
         <a class="hide-sm" href="/#sistemas">Sistemas</a>
-        <a class="hide-sm" href="#como-funciona">Como funciona</a>
+        <a class="hide-sm" href="#por-dentro">Por dentro</a>
         <a class="hide-sm" href="#planos">Plano</a>
-        <a class="btn btn-wa btn-sm" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Iuris%20no%20site%20da%20Lexxo%20e%20quero%20saber%20mais." target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-gold btn-sm" href="/iuris/assinar/">Assinar</a>
       </div>
     </nav>
     <p style="margin:0"><a class="voltar" href="/#sistemas">&larr; Todos os sistemas</a></p>
     <div class="hero">
       <div>
         <p class="eyebrow">Iuris · para escritórios de advocacia</p>
-        <h1>O escritório em ordem: clientes, processos e prazos num só lugar.</h1>
+        <h1>O escritório em ordem: <em>clientes, processos e prazos</em> num só lugar.</h1>
         <p class="lead">O Iuris organiza o dia a dia do seu escritório de advocacia: cadastro de clientes, processos, compromissos, tarefas da equipe, documentos e honorários. Abre no navegador, sem instalar nada.</p>
         <div class="ctas">
-          <a class="btn btn-wa" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Iuris%20no%20site%20da%20Lexxo%20e%20quero%20uma%20demonstra%C3%A7%C3%A3o%20para%20o%20meu%20escrit%C3%B3rio." target="_blank" rel="noopener">Pedir uma demonstração</a>
-          <a class="btn btn-line" href="#planos">Ver o plano</a>
+          <a class="btn btn-gold" href="/iuris/assinar/">Assinar por R$ 49,90/mês</a>
+          <a class="btn btn-line" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Iuris%20no%20site%20da%20Lexxo%20e%20quero%20uma%20demonstra%C3%A7%C3%A3o%20para%20o%20meu%20escrit%C3%B3rio." target="_blank" rel="noopener">Pedir uma demonstração</a>
           <a class="btn btn-line" href="https://iuris.lexxosistemas.com.br/index.php/admin/login">Entrar no sistema</a>
         </div>
-        <small>R$ 49,90 por mês. Atendimento pelo WhatsApp (43) 99937-1415.</small>
+        <small>Pagamento por Pix, sem fidelidade. Atendimento pelo WhatsApp (43) 99937-1415.</small>
       </div>
-      <div class="proc-stage" aria-hidden="true">
-        <div class="proc">
-          <span class="p-aviso">exemplo</span>
-          <div class="p-top"><span>PROCESSO</span><span class="p-tag">Em andamento</span></div>
-          <h3>Ação de cobrança</h3>
-          <p class="p-sub">Cliente: Maria Souza Ltda.</p>
-          <div class="p-sep"></div>
-          <div class="p-row"><span>Tribunal</span><b>Vara Cível</b></div>
-          <div class="p-row"><span>Fase</span><b>Contestação</b></div>
-          <div class="p-row"><span>Responsável</span><b>Dr. André</b></div>
-          <div class="p-row"><span>Tarefa da equipe</span><b>Juntar documentos</b></div>
-          <div class="p-prazo">Próximo prazo: em 3 dias</div>
-        </div>
+      <div class="iu-stage">
+        <div class="iu-frame" data-zoom="/iuris/img/painel.png"><div class="bar"><i></i><i></i><i></i></div><img src="/iuris/img/painel.png" alt="Painel inicial do Iuris, com clientes, processos, tarefas e agenda" width="1347" height="600"></div>
+        <div class="iu-side" data-zoom="/iuris/img/menu.png"><img src="/iuris/img/menu.png" alt="Menu do Iuris: processos, tarefas, documentos, relatórios e mais" width="172" height="583"></div>
       </div>
     </div>
   </div>
 </header>
 
 <main>
+  <section id="por-dentro">
+    <div class="wrap">
+      <h2>Veja o Iuris por dentro</h2>
+      <p class="intro">Telas reais do sistema (aqui sem registros, só para mostrar o visual). Clique em uma imagem para ampliar.</p>
+      <div class="iu-gal">
+        <figure><div class="iu-frame" data-zoom="/iuris/img/processos.png"><div class="bar"><i></i><i></i><i></i></div><img src="/iuris/img/processos.png" alt="Lista de processos com filtros por cliente, tribunal, localização e fase" width="1187" height="473" loading="lazy"></div><figcaption><strong>Processos</strong><span>Filtre por cliente, tribunal, localização, fase e datas de protocolo e audiência.</span></figcaption></figure>
+        <figure><div class="iu-frame" data-zoom="/iuris/img/tarefas.png"><div class="bar"><i></i><i></i><i></i></div><img src="/iuris/img/tarefas.png" alt="Tela de tarefas da equipe com prioridade e data de vencimento" width="1185" height="473" loading="lazy"></div><figcaption><strong>Tarefas da equipe</strong><span>Quem faz o quê, com prioridade e data de vencimento.</span></figcaption></figure>
+        <figure><div class="iu-frame" data-zoom="/iuris/img/documentos.png"><div class="bar"><i></i><i></i><i></i></div><img src="/iuris/img/documentos.png" alt="Documentos organizados por processo" width="1186" height="439" loading="lazy"></div><figcaption><strong>Documentos</strong><span>Arquivos guardados junto do processo, fáceis de achar.</span></figcaption></figure>
+        <figure><div class="iu-frame" data-zoom="/iuris/img/relatorios.png"><div class="bar"><i></i><i></i><i></i></div><img src="/iuris/img/relatorios.png" alt="Relatórios de faturamento por mês, semana, ano e cliente" width="1170" height="582" loading="lazy"></div><figcaption><strong>Relatórios</strong><span>Quanto entrou, por mês, semana, ano ou cliente.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
   <section id="como-funciona">
     <div class="wrap">
       <h2>Um dia no escritório, do começo ao fim</h2>
       <p class="intro">Tudo o que a equipe precisa fica em um sistema só, no navegador do computador ou do celular. Menos papel solto, menos planilha, menos prazo esquecido.</p>
-      <ol class="day">
-        <li><span class="hour">08:30</span><h3>Abre o painel</h3><p>Os compromissos e os processos com prazo próximo aparecem logo na tela inicial.</p></li>
-        <li><span class="hour">10:00</span><h3>Cliente novo</h3><p>Cadastro com contatos e dados do cliente, e acesso se você quiser que ele acompanhe.</p></li>
-        <li><span class="hour">11:30</span><h3>Processo aberto</h3><p>Tribunal, categoria, fase e responsável, com tarefas distribuídas para a equipe.</p></li>
-        <li><span class="hour">15:00</span><h3>Documentos no lugar</h3><p>Arquivos guardados junto do processo, fáceis de achar quando precisar.</p></li>
-        <li><span class="hour">17:30</span><h3>Honorários</h3><p>Fatura e recibo emitidos, e o relatório de quanto entrou no mês.</p></li>
+      <ol class="iu-day iu-grid3d">
+        <li class="iu-card"><span class="hour">08:30</span><h3>Abre o painel</h3><p>Os compromissos e os processos com prazo próximo aparecem logo na tela inicial.</p></li>
+        <li class="iu-card"><span class="hour">10:00</span><h3>Cliente novo</h3><p>Cadastro com contatos e dados do cliente, e acesso se você quiser que ele acompanhe.</p></li>
+        <li class="iu-card"><span class="hour">11:30</span><h3>Processo aberto</h3><p>Tribunal, categoria, fase e responsável, com tarefas distribuídas para a equipe.</p></li>
+        <li class="iu-card"><span class="hour">15:00</span><h3>Documentos no lugar</h3><p>Arquivos guardados junto do processo, fáceis de achar quando precisar.</p></li>
+        <li class="iu-card"><span class="hour">17:30</span><h3>Honorários</h3><p>Fatura e recibo emitidos, e o relatório de quanto entrou no mês.</p></li>
       </ol>
-      <div class="also">
-        <div><strong>Clientes e contatos</strong><span>Cadastro completo, com histórico de processos de cada cliente.</span></div>
-        <div><strong>Processos</strong><span>Fases, tribunais, categorias, favoritos e arquivo de processos encerrados.</span></div>
-        <div><strong>Compromissos e prazos</strong><span>Agenda do escritório e aviso do que vence nos próximos dias.</span></div>
-        <div><strong>Tarefas da equipe</strong><span>Quem faz o quê, até quando, com comentários e lista de afazeres.</span></div>
-        <div><strong>Documentos</strong><span>Envio e organização de arquivos por processo e por cliente.</span></div>
-        <div><strong>Honorários, faturas e recibos</strong><span>Controle do que foi cobrado e recebido, com relatórios por mês, semana e cliente.</span></div>
-        <div><strong>Advogado, secretária e estagiário</strong><span>Três perfis de acesso, cada um vê e faz só o que o escritório permitir.</span></div>
-        <div><strong>Registro de atividades</strong><span>Fica anotado quem criou, alterou ou apagou cada coisa no sistema.</span></div>
-        <div><strong>Mensagens e avisos internos</strong><span>A equipe se comunica dentro do sistema, sem depender de grupo de conversa.</span></div>
+      <div class="iu-also iu-grid3d">
+        <div class="iu-card"><strong>Clientes e contatos</strong><span>Cadastro completo, com histórico de processos de cada cliente.</span></div>
+        <div class="iu-card"><strong>Processos</strong><span>Fases, tribunais, categorias, favoritos e arquivo de processos encerrados.</span></div>
+        <div class="iu-card"><strong>Compromissos e prazos</strong><span>Agenda do escritório e aviso do que vence nos próximos dias.</span></div>
+        <div class="iu-card"><strong>Tarefas da equipe</strong><span>Quem faz o quê, até quando, com comentários e lista de afazeres.</span></div>
+        <div class="iu-card"><strong>Documentos</strong><span>Envio e organização de arquivos por processo e por cliente.</span></div>
+        <div class="iu-card"><strong>Honorários, faturas e recibos</strong><span>Controle do que foi cobrado e recebido, com relatórios por mês, semana e cliente.</span></div>
+        <div class="iu-card"><strong>Advogado, secretária e estagiário</strong><span>Três perfis de acesso, cada um vê e faz só o que o escritório permitir.</span></div>
+        <div class="iu-card"><strong>Registro de atividades</strong><span>Fica anotado quem criou, alterou ou apagou cada coisa no sistema.</span></div>
+        <div class="iu-card"><strong>Mensagens e avisos internos</strong><span>A equipe se comunica dentro do sistema, sem depender de grupo de conversa.</span></div>
       </div>
     </div>
   </section>
@@ -122,25 +108,23 @@
     <div class="wrap">
       <h2>Plano</h2>
       <p class="intro">Um plano só, com tudo incluído. Pagamento mensal por Pix, sem fidelidade.</p>
-      <div class="plans">
-        <article class="plan featured unico">
-          <h3>Iuris</h3>
-          <p class="for">Para o escritório de advocacia, pequeno ou médio.</p>
-          <div class="price">R$ 49,90 <small>por mês</small></div>
-          <p class="year">Sem taxa de adesão.</p>
-          <ul>
-            <li>Clientes, contatos e processos</li>
-            <li>Compromissos, prazos e tarefas</li>
-            <li>Documentos por processo</li>
-            <li>Honorários, faturas e recibos</li>
-            <li>Relatórios de ganhos</li>
-            <li>Perfis: advogado, secretário(a) e estagiário(a)</li>
-            <li>Registro de atividades</li>
-            <li>Suporte pelo WhatsApp e atualizações</li>
-          </ul>
-          <a class="btn btn-blue" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20Iuris%20no%20site%20da%20Lexxo%20e%20quero%20assinar%20para%20o%20meu%20escrit%C3%B3rio." target="_blank" rel="noopener">Quero assinar</a>
-        </article>
-      </div>
+      <article class="iu-plan">
+        <h3>Iuris</h3>
+        <p class="for">Para o escritório de advocacia, pequeno ou médio.</p>
+        <div class="price">R$ 49,90 <small>por mês</small></div>
+        <p class="year">Sem taxa de adesão.</p>
+        <ul>
+          <li>Clientes, contatos e processos</li>
+          <li>Compromissos, prazos e tarefas</li>
+          <li>Documentos por processo</li>
+          <li>Honorários, faturas e recibos</li>
+          <li>Relatórios de ganhos</li>
+          <li>Perfis: advogado, secretário(a) e estagiário(a)</li>
+          <li>Registro de atividades</li>
+          <li>Suporte pelo WhatsApp e atualizações</li>
+        </ul>
+        <a class="btn btn-gold" href="/iuris/assinar/">Assinar agora</a>
+      </article>
       <p class="note">O Iuris organiza o escritório: ele não protocola petições nem consulta os tribunais automaticamente, e não emite nota fiscal. A conferência dos prazos processuais continua sendo responsabilidade do advogado. Veja os <a href="/iuris/termos/">termos de uso e a proteção dos dados (LGPD)</a>.</p>
     </div>
   </section>
@@ -211,5 +195,18 @@
     <p class="aviso-indep">A Lexxo Sistemas é uma empresa independente, sem vínculo com a SEED, os NREs, prefeituras ou outros órgãos públicos. Nomes de sistemas e órgãos são citados apenas para indicar compatibilidade.</p>
   </div>
 </footer>
+<script>
+(function () {
+  var z = document.createElement('div'); z.className = 'iu-zoom'; z.innerHTML = '<span aria-hidden="true">&times;</span><img alt="">'; document.body.appendChild(z);
+  var img = z.querySelector('img');
+  function fecha() { z.classList.remove('on'); }
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-zoom]') : null;
+    if (el) { img.src = el.getAttribute('data-zoom'); img.alt = (el.querySelector('img') || {}).alt || ''; z.classList.add('on'); }
+    else if (z.classList.contains('on')) { fecha(); }
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { fecha(); } });
+})();
+</script>
 </body>
 </html>

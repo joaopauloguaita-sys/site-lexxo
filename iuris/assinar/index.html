@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Assinar o Iuris — R$ 49,90 por mês</title>
+<meta name="description" content="Assine o Iuris, o sistema para escritórios de advocacia. Pagamento por Pix, acesso liberado na hora, sem fidelidade.">
+<meta name="theme-color" content="#070B2E">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="canonical" href="https://lexxosistemas.com.br/iuris/assinar/">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Lexxo Sistemas">
+<meta property="og:title" content="Iuris — sistema de gestão para escritórios de advocacia">
+<meta property="og:description" content="Clientes, processos, prazos, tarefas, documentos e honorários do seu escritório num só lugar. R$ 49,90 por mês.">
+<meta property="og:url" content="https://lexxosistemas.com.br/iuris/assinar/">
+<meta property="og:image" content="https://lexxosistemas.com.br/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/iuris/iuris.css">
+<script src="/iuris/assinar/config.js"></script>
+</head>
+<body class="iu">
+<header class="top">
+  <div class="wrap">
+    <nav class="nav" aria-label="Principal">
+      <a class="brand" href="/"><img src="/assets/logo.png" alt="" width="34" height="34">Lexxo <span class="brand-sub">Sistemas</span></a>
+      <div class="nav-links"><a href="/iuris/">&larr; Voltar ao Iuris</a></div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="assinar">
+    <div class="wrap">
+      <p class="eyebrow">Iuris · assinatura</p>
+      <h2>Assine o Iuris</h2>
+      <p class="intro">Pagamento por Pix. Assim que o banco confirma, o escritório é criado e o acesso chega no seu e-mail.</p>
+
+      <div class="caixa" id="compra-fechada">
+        <h3 id="fechada-titulo">As assinaturas abrem em breve</h3>
+        <p class="muted" id="fechada-texto">Chame no WhatsApp para assinar agora ou para ser avisado quando abrir.</p>
+        <a class="btn btn-wa" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Quero%20assinar%20o%20Iuris." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+
+      <div class="caixa" id="compra-form" hidden>
+        <h3>Dados do escritório</h3>
+        <div class="resumo"><span>Iuris, plano mensal</span><b><span data-preco>R$ 49,90</span></b></div>
+        <div class="erro" id="compra-erro" role="alert" hidden></div>
+        <form id="form-compra" novalidate>
+          <div class="campo"><label for="escritorio">Nome do escritório</label><input type="text" id="escritorio" name="escritorio" autocomplete="organization" maxlength="120" required></div>
+          <div class="campo"><label for="responsavel">Responsável (quem vai usar o acesso principal)</label><input type="text" id="responsavel" name="responsavel" autocomplete="name" maxlength="120" required></div>
+          <div class="campo"><label for="email">E-mail (será o seu login)</label><input type="email" id="email" name="email" autocomplete="email" maxlength="160" required></div>
+          <label class="marca"><input type="checkbox" id="aceite" required><span>Li e aceito os <a href="/iuris/termos/" target="_blank" rel="noopener">Termos de Uso e a proteção de dados (LGPD) do Iuris</a> e a <a href="/privacidade/" target="_blank" rel="noopener">Política de Privacidade</a>. Sei que posso cancelar quando quiser, sem multa.</span></label>
+          <button class="btn btn-gold btn-comprar" type="submit" id="btn-comprar">Gerar o Pix de <span data-preco>R$ 49,90</span></button>
+        </form>
+      </div>
+
+      <div class="caixa" id="compra-pix" hidden>
+        <h3 id="pix-titulo">Pague com Pix</h3>
+        <p class="muted">Valor: <strong id="pix-valor"></strong>. Abra o app do seu banco, escolha Pix e leia o QR Code ou use o Pix copia e cola.</p>
+        <div class="pixbox">
+          <div class="qr" id="pix-qr" aria-label="QR Code do Pix"></div>
+          <div>
+            <label for="pix-codigo" style="font-weight:700">Pix copia e cola</label>
+            <textarea id="pix-codigo" readonly></textarea>
+            <div class="acoes"><button class="btn btn-gold btn-sm" type="button" id="btn-copiar-pix" style="border:0;cursor:pointer;font-family:inherit">Copiar o código</button></div>
+          </div>
+        </div>
+        <div class="aguarde" aria-live="polite"><span class="bolinha"></span><span>Aguardando o pagamento. Pode deixar esta página aberta.</span></div>
+        <p class="muted" style="margin-top:16px;font-size:.92rem">Pagou e nada aconteceu em alguns minutos? Chame no WhatsApp com o e-mail da assinatura.</p>
+      </div>
+
+      <div class="caixa" id="compra-pago" hidden>
+        <h3 class="ok-titulo" id="pago-titulo">Pagamento confirmado. Obrigado!</h3>
+        <div id="pago-aguarde" hidden>
+          <p class="muted">Estamos criando o seu escritório. Isso leva alguns instantes e esta página atualiza sozinha. O acesso também vai para o seu e-mail.</p>
+          <div class="aguarde" aria-live="polite"><span class="bolinha"></span><span>Preparando o seu escritório...</span></div>
+        </div>
+        <div id="pago-acesso" hidden>
+          <p class="muted">Seu escritório está pronto. O login é o e-mail abaixo.</p>
+          <div class="chave" id="acesso-login"></div>
+          <div class="acoes"><a class="btn btn-gold btn-sm" id="btn-entrar" href="https://iuris.lexxosistemas.com.br/index.php/admin/login" target="_blank" rel="noopener">Entrar no Iuris</a></div>
+          <ol class="passos">
+            <li>Abra o e-mail com o assunto do Iuris: a senha provisória está lá. Por segurança, ela não aparece nesta página.</li>
+            <li>Entre com o login acima e a senha provisória.</li>
+            <li>Troque a senha no primeiro acesso.</li>
+          </ol>
+          <p class="muted" style="margin-top:14px" id="pago-email"></p>
+          <p class="muted" id="pago-ate"></p>
+        </div>
+      </div>
+      <noscript><p class="note">Para assinar é preciso ativar o JavaScript no navegador. Ou chame no WhatsApp (43) 99937-1415.</p></noscript>
+      <p class="note">Cobrança mensal por Pix: uns 7 dias antes de vencer, enviamos por e-mail o link para pagar a próxima mensalidade. Se passar do prazo sem pagamento, o acesso do escritório é bloqueado (os dados ficam guardados) e volta assim que o Pix é pago. Detalhes nos <a href="/iuris/termos/">termos</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Lexxo Sistemas</h4>
+        <p>Sistemas e aplicativos para o seu negócio funcionar melhor, prontos para usar ou feitos sob medida.</p>
+      </div>
+      <div>
+        <h4>Sistemas</h4>
+        <ul>
+          <li><a href="/food/">Lexxo Food</a></li>
+          <li><a href="/studio/">Lexxo Studio</a></li>
+          <li><a href="/secretario/">João, Secretário Escolar</a></li>
+          <li><a href="/iuris/">Iuris</a></li>
+          <li><a href="/pdf/">Lexxo PDF Extract (grátis)</a></li>
+          <li><a href="/#sistemas">Oficina OS (em breve)</a></li>
+          <li><a href="/sob-medida/">Sob medida</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Lexxo%20Sistemas%20e%20quero%20saber%20mais." target="_blank" rel="noopener">WhatsApp (43) 99937-1415</a></li>
+          <li><a href="https://instagram.com/lexxosistemas" target="_blank" rel="noopener">Instagram @lexxosistemas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Informações</h4>
+        <ul>
+          <li><a href="/iuris/termos/">Termos do Iuris e LGPD</a></li>
+          <li><a href="/termos/">Termos de uso (Studio)</a></li>
+          <li><a href="/privacidade/">Privacidade</a></li>
+          <li><a href="/reembolso/">Reembolso (7 dias)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fim"><span>&copy; 2026 Lexxo Sistemas. Cambará, Paraná.</span><span>João, Secretário Escolar, Lexxo Food, Lexxo Studio, Iuris e Lexxo PDF Extract são produtos da Lexxo Sistemas.</span></div>
+    <p class="aviso-indep">A Lexxo Sistemas é uma empresa independente, sem vínculo com a SEED, os NREs, prefeituras ou outros órgãos públicos. Nomes de sistemas e órgãos são citados apenas para indicar compatibilidade.</p>
+  </div>
+</footer>
+<script src="/studio/vendor/qrcode.js"></script>
+<script src="/iuris/assinar/assinar.js"></script>
+</body>
+</html>
