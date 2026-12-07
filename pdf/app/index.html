@@ -444,6 +444,33 @@ footer{color:#8ea0cf}footer b{color:var(--gold2)}
 .lvl label:has(input:checked){border-color:var(--gold);background:rgba(217,180,90,.14)}
 .lvl b{display:block;color:#fff}.lvl small{color:#aebce0;font-weight:400}
 .hfr{width:100%;height:420px;border:0;background:#fff;border-radius:10px}
+/* divulgação Lexxo: faixa sob o menu e janela de boas-vindas */
+.lxbar{display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 14px;background:linear-gradient(120deg,#7d1623,#b4232f 50%,#7d1623);border-bottom:1px solid var(--gold);color:#fff;font-size:14px;line-height:1.35;min-height:40px}
+.lxbar[hidden]{display:none}
+.lxbar a{color:#fff;text-decoration:none;text-align:center;flex:1;transition:opacity .35s}
+.lxbar a.fade{opacity:0}
+.lxbar b{color:var(--gold2);margin-right:6px}
+.lxbar u{color:var(--gold2);font-weight:700;white-space:nowrap;margin-left:6px}
+.lxbar a:hover u{color:#fff}
+.lxbar button{flex:0 0 auto;width:28px;height:28px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.2);color:#fff;font-size:18px;line-height:1;cursor:pointer;padding:0}
+.lxbar button:hover{background:rgba(0,0,0,.4)}
+#promoModal{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(2,8,30,.72);backdrop-filter:blur(3px)}
+#promoModal[hidden]{display:none}
+#promoModal .pm{position:relative;width:min(480px,100%);max-height:92vh;overflow:auto;text-align:center;padding:30px 26px 24px;border-radius:22px;background:linear-gradient(160deg,#10307a,#071440);border:1px solid var(--gold);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+#promoModal .px{position:absolute;right:12px;top:12px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:22px;line-height:1;cursor:pointer;padding:0}
+#promoModal .px:hover{background:rgba(255,255,255,.2)}
+#promoModal img{width:64px;height:64px;border-radius:16px;margin-bottom:10px}
+#promoModal h2{margin:0 0 6px;font-size:22px;color:#fff}
+#promoModal h2 em{font-style:normal;color:var(--gold2)}
+#promoModal p{margin:8px 0;color:#c9d6f5;font-size:15px;line-height:1.5}
+#promoModal .pl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 4px}
+#promoModal .pl span{padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);font-size:13px;font-weight:600;color:#fff}
+#promoModal .pb{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+#promoModal .pb a,#promoModal .pb button{display:block;border-radius:12px;padding:12px 16px;font-weight:800;font-size:15px;font-family:inherit;text-decoration:none;cursor:pointer;border:0;text-align:center}
+#promoModal .pg{background:linear-gradient(135deg,#f4de9a,#d9b45a);color:#241906}
+#promoModal .pw{background:#25d366;color:#06210f}
+#promoModal .pc{background:transparent;border:1px solid rgba(255,255,255,.3)!important;color:#fff}
+#promoModal .pc:hover{background:rgba(255,255,255,.1)}
 
 #pwaBar{position:fixed;left:0;right:0;top:0;z-index:90;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 14px;background:linear-gradient(120deg,#8c1523,#b4232f 50%,#8c1523);border-bottom:2px solid #f4de9a;color:#fff;box-shadow:0 8px 24px rgba(0,0,10,.5)}
 #pwaBar[hidden]{display:none}
@@ -492,6 +519,7 @@ footer{color:#8ea0cf}footer b{color:var(--gold2)}
 </header>
 
 <nav class="nav" id="nav"></nav>
+<div class="lxbar" id="promoBar" role="complementary" aria-label="Divulgação Lexxo Sistemas"><a id="promoLink" href="https://lexxosistemas.com.br" target="_blank" rel="noopener"><b>Lexxo Sistemas</b><span id="promoTxt"></span><u>Conhecer →</u></a><button type="button" id="promoX" aria-label="Fechar esta faixa" title="Fechar">×</button></div>
 
 <main>
   <div id="v-home" class="view"></div>
@@ -609,6 +637,58 @@ footer{color:#8ea0cf}footer b{color:var(--gold2)}
 </div>
 <div id="busy" hidden><div class="spin"></div><div id="busyMsg">Carregando…</div><div id="busySub" style="color:var(--muted);font-size:13px"></div><button type="button" class="btn" id="busyCancel" hidden>Cancelar</button></div>
 <div id="toast" class="toast"></div>
+<div id="promoModal" hidden>
+  <div class="pm" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <button type="button" class="px" id="pmX" aria-label="Fechar">×</button>
+    <img id="pmLogo" alt="Lexxo" width="64" height="64">
+    <h2 id="pmTitle">Bem-vindo ao <em>Lexxo PDF Extract</em></h2>
+    <p>Esta ferramenta é <b>grátis</b> e foi feita pela <b>Lexxo Sistemas</b>, de Cambará, Paraná.</p>
+    <p>Conheça os nossos sistemas, prontos para usar ou feitos sob medida para o seu negócio:</p>
+    <div class="pl"><span>Lexxo Food</span><span>Lexxo Studio</span><span>Iuris</span><span>Sob medida</span></div>
+    <div class="pb">
+      <a class="pg" href="https://lexxosistemas.com.br" target="_blank" rel="noopener" id="pmSite">Conhecer a Lexxo Sistemas</a>
+      <a class="pw" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vim%20pelo%20Lexxo%20PDF%20Extract%20e%20quero%20saber%20mais." target="_blank" rel="noopener" id="pmWa">Falar no WhatsApp</a>
+      <button type="button" class="pc" id="pmGo">Continuar usando a ferramenta</button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var SITE='https://lexxosistemas.com.br';
+  var MSG=[
+    ['Sistemas, aplicativos e sites sob medida para o seu negócio.',SITE+'/sob-medida/'],
+    ['Lexxo Food: cardápio, mesas, cozinha, caixa e delivery para restaurantes.',SITE+'/food/'],
+    ['Lexxo Studio: mesa de som, equalizador e editor de vídeo para Windows.',SITE+'/studio/'],
+    ['Iuris: clientes, processos e prazos do seu escritório de advocacia.',SITE+'/iuris/'],
+    ['Precisa de um sistema que não existe pronto? A gente cria.',SITE+'/sob-medida/']
+  ];
+  function ss(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v);}catch(e){}return null;}
+  var bar=document.getElementById('promoBar'),link=document.getElementById('promoLink'),txt=document.getElementById('promoTxt');
+  var i=0,timer=null;
+  function put(){var m=MSG[i%MSG.length];txt.textContent=m[0];link.href=m[1];}
+  function next(){link.classList.add('fade');setTimeout(function(){i++;put();link.classList.remove('fade');},350);}
+  if(ss('lexxoBarOff')){bar.hidden=true;}
+  else{put();timer=setInterval(next,7000);}
+  document.getElementById('promoX').onclick=function(){bar.hidden=true;if(timer)clearInterval(timer);ss('lexxoBarOff','1');};
+
+  var mod=document.getElementById('promoModal'),last=null;
+  function close(){mod.hidden=true;document.removeEventListener('keydown',key);if(last&&last.focus){try{last.focus();}catch(e){}}}
+  function key(e){if(e.key==='Escape')close();}
+  function open(){
+    var lg=document.querySelector('header.top .logo');
+    if(lg)document.getElementById('pmLogo').src=lg.src;
+    last=document.activeElement;mod.hidden=false;
+    document.addEventListener('keydown',key);
+    document.getElementById('pmGo').focus();
+    ss('lexxoPromoSeen','1');
+  }
+  document.getElementById('pmX').onclick=close;
+  document.getElementById('pmGo').onclick=close;
+  mod.addEventListener('click',function(e){if(e.target===mod)close();});
+  if(!ss('lexxoPromoSeen')){setTimeout(function(){if(!ss('lexxoPromoSeen'))open();},1400);}
+  window.LexxoPromo={open:open,close:close};
+})();
+</script>
 
 <!-- bibliotecas embutidas (funciona offline) -->
 <script type="text/plain" id="pdfjs-worker">/**
