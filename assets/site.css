@@ -329,6 +329,7 @@ footer.rodape .fim { border-top: 1px solid rgba(255,255,255,.12); margin-top: 28
 .tile.t-s { --c1: #19B7F2; --c2: #3C4DF0; --c3: #8B2BE6; --edge: #1B2A8C; }
 .tile.t-i { --c1: #3A4BB0; --c2: #1E2A7A; --c3: #0D1448; --edge: #080C2E; border-color: rgba(233,196,106,.7); }
 .tile.t-i b { color: var(--gold); }
+.tile.t-e { --c1: #0A9C95; --c2: #063D80; --c3: #002058; --edge: #001440; }
 .tile.t-p { --c1: #FF8A3C; --c2: #E8344F; --c3: #B01FD0; --edge: #7A1440; }
 .tile.t-l { --c1: #22C7A9; --c2: #1B8FD6; --c3: #5B2BD6; --edge: #0F4C7A; }
 .tile.soon { background: linear-gradient(150deg, rgba(255,255,255,.12), rgba(255,255,255,.04)); border: 1.5px dashed rgba(255,255,255,.35);

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PEI - PAEE — plano de AEE e PEI para redes municipais de ensino | Lexxo Sistemas</title>
+<meta name="description" content="PEI - PAEE: estudo de caso, PAEE e PEI de cada estudante num só sistema, com parecer e homologação da Secretaria de Educação, painel da família, gráficos da rede e PDF oficial.">
+<meta name="theme-color" content="#070B2E">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="canonical" href="https://lexxosistemas.com.br/pei/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Lexxo Sistemas">
+<meta property="og:title" content="PEI - PAEE — plano de AEE e PEI para redes municipais de ensino">
+<meta property="og:description" content="Estudo de caso, PAEE e PEI de cada estudante, com parecer da Secretaria, painel da família e PDF oficial.">
+<meta property="og:url" content="https://lexxosistemas.com.br/pei/">
+<meta property="og:image" content="https://lexxosistemas.com.br/pei/video/capa.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.sx-hero { padding: 24px 0 64px; }
+.sx-hero-g { display: grid; grid-template-columns: 1fr 1.15fr; gap: 44px; align-items: center; padding-top: 22px; }
+.sx-hero h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2.1rem, 4.6vw, 3.5rem); line-height: 1.04; letter-spacing: -.02em; margin: 0 0 18px; }
+.sx-hero .lead { font-size: 1.15rem; color: #C9CFF2; max-width: 33em; margin: 0 0 26px; }
+.sx-hero .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.sx-hero small { display: block; margin-top: 14px; color: #8D95C9; }
+.sx-stage { position: relative; }
+.sx-stage::before { content: ""; position: absolute; inset: 6% 2%; background: radial-gradient(closest-side, rgba(11,59,245,.6), rgba(210,29,240,.28) 62%, transparent); filter: blur(34px); }
+.sx-stage .sx-frame { position: relative; transform: perspective(1400px) rotateY(-7deg) rotateX(2deg); }
+.sx-frame { background: #0E1440; border-radius: 14px; overflow: hidden; box-shadow: 0 28px 60px rgba(7,11,46,.45), 0 0 0 1px rgba(255,255,255,.08); }
+.sx-bar { display: flex; gap: 6px; padding: 10px 14px; background: #161C52; }
+.sx-bar i { width: 10px; height: 10px; border-radius: 50%; background: #3B4486; display: block; }
+.sx-frame img { width: 100%; display: block; }
+.sx-selo { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+.sx-selo span { font-family: var(--mono); font-size: .78rem; color: #C9CFF2; border: 1px solid rgba(255,255,255,.22); border-radius: 999px; padding: 5px 12px; }
+.sx-pain { background: #fff; border-bottom: 1px solid var(--line); }
+.sx-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.sx-card { background: var(--paper); border: 2px solid var(--line); border-radius: 18px; padding: 22px; }
+.sx-card h3 { font-family: var(--display); font-size: 1.15rem; margin: 12px 0 6px; line-height: 1.15; }
+.sx-card p { margin: 0; color: var(--muted); font-size: .96rem; }
+.sx-ic { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; color: #fff; background: linear-gradient(145deg, #1B2BD8, #7A1FD8 60%, #D21DF0); }
+.sx-row { padding: 80px 0; }
+.sx-alt { background: #fff; }
+.sx-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 54px; align-items: center; }
+.sx-rev { grid-template-columns: 1.25fr 1fr; }
+.sx-rev .sx-text { order: 2; }
+.sx-k { font-family: var(--mono); font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); margin: 0 0 10px; font-weight: 600; }
+.sx-row h2 { margin-bottom: 16px; }
+.sx-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 11px; }
+.sx-list li { position: relative; padding-left: 28px; color: var(--ink); }
+.sx-list li::before { content: ""; position: absolute; left: 0; top: .4em; width: 16px; height: 16px; border-radius: 50%; background: linear-gradient(145deg, #1B2BD8, #D21DF0); }
+.sx-list li::after { content: ""; position: absolute; left: 5px; top: calc(.4em + 4px); width: 5px; height: 8px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg) scale(.9); transform-origin: center; margin-top: -2px; }
+.sx-vis .sx-frame { box-shadow: 0 22px 50px rgba(11,59,245,.16), 0 0 0 1px var(--line); }
+.sx-phones { display: flex; gap: 22px; justify-content: center; align-items: flex-start; }
+.sx-phone { width: min(230px, 44%); border-radius: 28px; padding: 8px; background: #0E1440; box-shadow: 0 22px 50px rgba(11,59,245,.22), 0 0 0 1px var(--line); }
+.sx-phone img { border-radius: 21px; width: 100%; }
+.sx-p2 { margin-top: 34px; }
+.sx-dark { background: var(--navy); color: #fff; }
+.sx-dark .intro { color: #C9CFF2; }
+.sx-sec { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.sx-sec div { background: var(--navy-2); border: 1px solid rgba(255,255,255,.12); border-radius: 18px; padding: 22px; }
+.sx-sec h3 { font-family: var(--display); font-size: 1.1rem; margin: 12px 0 6px; }
+.sx-sec p { margin: 0; color: #C9CFF2; font-size: .95rem; }
+.sx-chips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 8px; }
+.sx-chip { background: #fff; border: 2px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.sx-chip b { display: block; font-family: var(--display); font-size: 1.1rem; }
+.sx-chip span { color: var(--muted); font-size: .95rem; }
+.sx-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; counter-reset: p; }
+.sx-step { text-align: center; }
+.sx-step::before { counter-increment: p; content: counter(p); display: grid; place-items: center; width: 52px; height: 52px; margin: 0 auto 12px; border-radius: 50%; color: #fff; font-family: var(--display); font-weight: 800; font-size: 1.3rem; background: linear-gradient(145deg, #1B2BD8, #D21DF0); }
+.sx-step b { display: block; font-family: var(--display); font-size: 1.05rem; }
+.sx-step span { color: var(--muted); font-size: .93rem; }
+.plan.unico { max-width: 520px; }
+.plan.unico .price { font-size: 1.9rem; }
+@media (max-width: 980px) {
+  .sx-hero-g, .sx-grid, .sx-rev { grid-template-columns: 1fr; gap: 30px; }
+  .sx-rev .sx-text { order: 0; }
+  .sx-stage .sx-frame { transform: none; }
+  .sx-cards { grid-template-columns: repeat(2, 1fr); }
+  .sx-sec, .sx-chips { grid-template-columns: repeat(2, 1fr); }
+  .sx-steps { grid-template-columns: repeat(2, 1fr); }
+  .sx-row { padding: 56px 0; }
+  .plan.unico { max-width: none; }
+}
+@media (max-width: 560px) {
+  .sx-cards, .sx-sec, .sx-chips { grid-template-columns: 1fr; }
+}
+
+/* ===== Imagens em 3D com destaque ===== */
+.sx-vis { position: relative; perspective: 1600px; }
+.sx-vis::before { content: ""; position: absolute; inset: 4% -4%; z-index: 0; background: radial-gradient(closest-side, rgba(11,59,245,.32), rgba(210,29,240,.18) 60%, transparent 75%); filter: blur(30px); }
+.sx-frame { position: relative; z-index: 1; border-radius: 16px; background: linear-gradient(160deg, #2A3170, #0E1440 40%); padding: 0; }
+.sx-vis .sx-frame, .sx-stage .sx-frame { transform-style: preserve-3d; transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s ease; cursor: zoom-in;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 1px 0 rgba(255,255,255,.35) inset, 0 8px 0 #0A0F36, 0 10px 0 rgba(255,255,255,.06), 0 40px 60px -14px rgba(11,20,120,.55), 0 70px 90px -30px rgba(210,29,240,.28);
+  -webkit-box-reflect: below 6px linear-gradient(transparent 78%, rgba(255,255,255,.16)); }
+.sx-vis .sx-frame { transform: rotateY(-9deg) rotateX(3deg) rotateZ(.4deg); }
+.sx-rev .sx-vis .sx-frame { transform: rotateY(9deg) rotateX(3deg) rotateZ(-.4deg); }
+.sx-vis .sx-frame:hover, .sx-stage .sx-frame:hover { transform: rotateY(0) rotateX(0) translateY(-8px) scale(1.03); box-shadow: 0 0 0 1px rgba(255,255,255,.2), 0 1px 0 rgba(255,255,255,.4) inset, 0 12px 0 #0A0F36, 0 50px 70px -14px rgba(11,20,120,.6), 0 80px 100px -30px rgba(210,29,240,.35); }
+.sx-frame::after { content: ""; position: absolute; inset: 0; border-radius: 16px; pointer-events: none; background: linear-gradient(115deg, rgba(255,255,255,.16) 0%, rgba(255,255,255,.04) 28%, transparent 42%, transparent 100%); }
+.sx-frame .sx-bar { background: linear-gradient(180deg, #2B3377, #161C52); border-bottom: 1px solid rgba(255,255,255,.08); }
+.sx-bar i:nth-child(1) { background: #FF6B6B; } .sx-bar i:nth-child(2) { background: #FFD166; } .sx-bar i:nth-child(3) { background: #4ADE80; }
+.sx-vis .sx-frame + div + .sx-frame { margin-left: 34px; margin-top: 6px; }
+.sx-alt { background: linear-gradient(180deg, #fff, #F1F4FF); }
+.sx-row:not(.sx-alt) { background: radial-gradient(700px 420px at 90% 30%, rgba(11,59,245,.07), transparent 65%); }
+.sx-alt .sx-vis::before { background: radial-gradient(closest-side, rgba(210,29,240,.26), rgba(11,59,245,.16) 62%, transparent 76%); }
+
+/* Celulares */
+.sx-phones { perspective: 1400px; position: relative; }
+.sx-phones::before { content: ""; position: absolute; inset: 0 8%; background: radial-gradient(closest-side, rgba(11,59,245,.3), rgba(210,29,240,.18) 60%, transparent 76%); filter: blur(28px); z-index: 0; }
+.sx-phone { position: relative; z-index: 1; padding: 9px; border-radius: 34px; cursor: zoom-in; transition: transform .45s cubic-bezier(.2,.7,.2,1);
+  background: linear-gradient(145deg, #4A5390, #10163F 45%, #2A3170);
+  box-shadow: 0 0 0 1px rgba(255,255,255,.2), inset 0 1px 0 rgba(255,255,255,.4), 0 8px 0 #0A0F36, 0 40px 50px -12px rgba(11,20,120,.55);
+  transform: rotateY(14deg) rotateX(3deg); -webkit-box-reflect: below 6px linear-gradient(transparent 80%, rgba(255,255,255,.14)); }
+.sx-phone::before { content: ""; position: absolute; top: 14px; left: 50%; transform: translateX(-50%); width: 34%; height: 7px; border-radius: 9px; background: #05071E; z-index: 2; opacity: .85; }
+.sx-phone::after { content: ""; position: absolute; inset: 0; border-radius: 34px; pointer-events: none; background: linear-gradient(120deg, rgba(255,255,255,.2), transparent 38%); }
+.sx-phone.sx-p2 { transform: rotateY(-14deg) rotateX(3deg); margin-top: 46px; }
+.sx-phone:hover { transform: rotateY(0) translateY(-10px) scale(1.04); }
+.sx-phone img { border-radius: 26px; }
+
+/* Ampliar imagem ao clicar */
+.sx-zoom { position: fixed; inset: 0; z-index: 99; background: rgba(5,8,36,.88); backdrop-filter: blur(8px); display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out; }
+.sx-zoom.on { display: flex; }
+.sx-zoom img { max-width: min(1200px, 96vw); max-height: 90vh; border-radius: 14px; box-shadow: 0 40px 90px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.2); }
+.sx-zoom span { position: absolute; top: 18px; right: 24px; color: #fff; font-size: 2rem; line-height: 1; }
+@media (max-width: 980px) {
+  .sx-vis .sx-frame, .sx-rev .sx-vis .sx-frame { transform: rotateY(-4deg) rotateX(2deg); }
+  .sx-vis .sx-frame + div + .sx-frame { margin-left: 14px; }
+}
+@media (max-width: 560px) {
+  .sx-phone, .sx-phone.sx-p2 { transform: none; }
+  .sx-vis .sx-frame, .sx-rev .sx-vis .sx-frame { transform: none; -webkit-box-reflect: unset; }
+}
+@media (prefers-reduced-motion: reduce) { .sx-frame, .sx-phone { transition: none !important; } }
+
+.pei-lei{width:100%;border-collapse:collapse;background:#fff;border:2px solid var(--line);border-radius:16px;overflow:hidden;font-size:.97rem}
+.pei-lei th{background:var(--navy);color:#fff;text-align:left;padding:13px 16px;font-family:var(--display)}
+.pei-lei td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:top}
+.pei-lei td:first-child{font-weight:600;width:36%}
+.pei-lei td:nth-child(2){color:var(--muted);width:20%;font-size:.9rem}
+.pei-pdfs{display:flex;gap:22px;justify-content:center;align-items:flex-start}
+.pei-pdfs .sx-frame{width:min(250px,46%);cursor:zoom-in}
+.pei-pdfs img{width:100%;display:block;border-radius:12px;background:#fff}
+.pei-nota{font-size:.88rem;color:var(--muted);margin-top:14px}
+@media (max-width:980px){.pei-lei td:first-child,.pei-lei td:nth-child(2){width:auto}.pei-lei{font-size:.9rem}}
+@media (max-width:560px){.pei-lei th:nth-child(2),.pei-lei td:nth-child(2){display:none}}
+.sx-frame.pdf{padding:0}
+</style>
+</head>
+<body>
+<header class="top sx-hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="Principal">
+      <a class="brand" href="/"><img src="/assets/logo.png" alt="" width="34" height="34">Lexxo <span class="brand-sub">Sistemas</span></a>
+      <div class="nav-links">
+        <a class="hide-sm" href="/#sistemas">Sistemas</a>
+        <a class="hide-sm" href="#lei">A lei</a>
+        <a class="hide-sm" href="#acessos">Acessos</a>
+        <a class="btn btn-wa btn-sm" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20sistema%20PEI%20-%20PAEE%20no%20site%20da%20Lexxo%20e%20quero%20saber%20mais%20para%20a%20nossa%20rede%20de%20ensino." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </nav>
+    <p style="margin:0"><a class="voltar" href="/#sistemas">&larr; Todos os sistemas</a></p>
+    <div class="sx-hero-g">
+      <div>
+        <p class="eyebrow">PEI - PAEE para redes de ensino</p>
+        <h1>Cada estudante com o seu plano, do estudo de caso ao PDF oficial.</h1>
+        <p class="lead">Estudo de caso, PAEE e PEI de todos os estudantes da rede num só lugar, com parecer e homologação da Secretaria de Educação, painel da família e gráficos para acompanhar as escolas. Abre no navegador, no computador ou no celular.</p>
+        <div class="ctas">
+          <a class="btn btn-wa" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20sistema%20PEI%20-%20PAEE%20no%20site%20da%20Lexxo%20e%20quero%20saber%20mais%20para%20a%20nossa%20rede%20de%20ensino." target="_blank" rel="noopener">Solicitar apresentação</a>
+          <a class="btn btn-line" href="#video">Ver o vídeo</a>
+        </div>
+        <div class="sx-selo"><span>Decreto 12.686/2025</span><span>Portaria MEC 421/2026</span><span>LGPD</span></div>
+        <small>Atendimento pelo WhatsApp (43) 99937-1415 · telas de exemplo com dados fictícios</small>
+      </div>
+      <div class="sx-stage"><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/pei/img/painel-rede.jpg" alt="Painel da Secretaria de Educação com os números da rede" width="1100" height="686"></div></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="vitrine" id="video">
+    <div class="wrap">
+      <p class="eyebrow">Veja funcionando</p>
+      <h2>Conheça o PEI - PAEE em menos de 2 minutos</h2>
+      <p class="intro">As principais telas do sistema, do login ao PDF oficial, com legendas.</p>
+      <div class="player-3d">
+        <div class="player" data-player>
+          <video preload="none" playsinline controls controlslist="nodownload" poster="/pei/video/capa.jpg" aria-label="Apresentação do PEI - PAEE"><source src="/pei/video/apresentacao.mp4" type="video/mp4"></video>
+          <img class="capa" src="/pei/video/capa.jpg" alt="" width="1280" height="720" loading="lazy">
+          <div class="shade"></div>
+          <button class="play" type="button" aria-label="Assistir à apresentação"></button>
+          <div class="rotulo">Assistir à apresentação · 1min41</div>
+        </div>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-wa" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20sistema%20PEI%20-%20PAEE%20no%20site%20da%20Lexxo%20e%20quero%20saber%20mais%20para%20a%20nossa%20rede%20de%20ensino." target="_blank" rel="noopener">Solicitar apresentação</a>
+      </div>
+    </div>
+  </section>
+<script>
+(function(){document.querySelectorAll('[data-player]').forEach(function(b){var v=b.querySelector('video');
+function go(e){if(b.classList.contains('on'))return;e.preventDefault();b.classList.add('on');v.play();}
+b.addEventListener('click',go);b.querySelector('.play').addEventListener('click',go);
+v.addEventListener('ended',function(){b.classList.remove('on');v.currentTime=0;});});})();
+</script>
+
+  <section class="sx-pain" id="o-que-e">
+    <div class="wrap">
+      <h2>Um plano para cada estudante, sem papel solto</h2>
+      <p class="intro">Hoje, cada escola costuma ter o seu modelo em Word, e a Secretaria só vê o que chega por e-mail. No PEI - PAEE, todos usam o mesmo caminho.</p>
+      <div class="sx-cards"><div class="sx-card"><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><h3>Estudo de caso</h3><p>Ponto de partida: quem é o estudante, quais barreiras ele encontra e o que ajuda.</p></div><div class="sx-card"><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg></span><h3>PAEE</h3><p>Recursos, tecnologia assistiva, apoio e formação necessários ao atendimento.</p></div><div class="sx-card"><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg></span><h3>PEI</h3><p>O que será feito na sala de aula, como será avaliado e a devolutiva à família.</p></div><div class="sx-card"><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 8v5l3 2"/></svg></span><h3>Acompanhamento</h3><p>Revisão a cada ano, parecer da Secretaria e homologação.</p></div></div>
+    </div>
+  </section>
+
+  <section id="lei">
+    <div class="wrap">
+      <h2>Pensado a partir da lei</h2>
+      <p class="intro">O sistema segue o que o Decreto nº 12.686/2025 (alterado pelo Decreto nº 12.773/2025) e a Portaria MEC nº 421/2026 pedem para o estudo de caso, o PAEE e o PEI.</p>
+      <table class="pei-lei"><thead><tr><th>O que a lei prevê</th><th>Onde está</th><th>Como o sistema atende</th></tr></thead><tbody><tr><td>Estudo de caso como etapa inicial</td><td>Decreto 12.686/2025, art. 11</td><td>Modelo de estudo de caso por estudante, aberto pela secretaria da escola, pela pedagoga ou pela professora do AEE.</td></tr><tr><td>PAEE e PEI nascem do estudo de caso, com atualização contínua</td><td>Decreto, art. 12; Portaria MEC 421/2026, art. 7º, IV</td><td>PAEE e PEI por estudante e por ano. Cada alteração é gravada, com autor, data e hora.</td></tr><tr><td>PAEE: materiais e recursos; tecnologia assistiva e comunicação alternativa; apoio, intérprete de Libras e guia-intérprete; formação e rede de proteção social</td><td>Portaria, art. 10, I a IV</td><td>Cada item tem a sua seção no PAEE, para não ser esquecido.</td></tr><tr><td>PEI: atividades do AEE articuladas com a sala comum; acessibilidade curricular, didática e na avaliação; monitoramento; devolutivas às famílias</td><td>Portaria, art. 11, I a IV</td><td>O PEI traz esses quatro blocos, com campos para a professora do AEE, a da sala comum e a pedagoga.</td></tr><tr><td>Revisão anual, compatível com a avaliação contínua</td><td>Portaria, art. 7º, § 3º</td><td>Um documento por estudante a cada ano, com campo de revisão e histórico de versões.</td></tr><tr><td>Matrícula e AEE não dependem de laudo</td><td>Portaria, art. 7º, § 4º</td><td>O laudo é opcional no cadastro, e o sistema lembra que o atendimento não depende dele.</td></tr><tr><td>Participação das famílias</td><td>Portaria, art. 11, IV; art. 32</td><td>Painel da família por link de convite, com relato de casa e "Li, estou ciente".</td></tr></tbody></table>
+      <p class="pei-nota">Resumo para apresentação. Vale sempre o texto oficial das normas, e a rede pode adotar um documento único ou documentos separados, conforme a decisão da Secretaria.</p>
+    </div>
+  </section>
+  <section class="sx-row sx-alt"><div class="wrap sx-grid">
+    <div class="sx-text"><p class="sx-k">Do rascunho à homologação</p><h2>O documento caminha por quem deve ver</h2><p>A escola escreve, a pedagoga revisa, a técnica da Secretaria dá o parecer e a Secretária ou a Diretora de Educação homologam. Se algo precisa melhorar, a Secretaria devolve com uma observação.</p><ul class="sx-list"><li>Cada campo mostra quem escreveu e quando</li><li>Depois de homologado, o documento fica protegido contra alterações</li><li>Cada profissional edita só o que é da sua função</li></ul></div>
+    <div class="sx-vis"><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/pei/img/paee.jpg" alt="PAEE com autoria e data em cada campo" width="1100" height="686" loading="lazy"></div></div></div></section>
+  <section class="sx-row"><div class="wrap sx-grid sx-rev">
+    <div class="sx-text"><p class="sx-k">Acompanhar a rede</p><h2>Gráficos fáceis, da rede até cada escola</h2><p>A Secretaria vê barras e pizzas com a situação dos documentos, quantos estudantes têm estudo de caso, PAEE e PEI e como estão as escolas, sem montar planilha.</p><ul class="sx-list"><li>Frases de leitura rápida no topo de cada painel</li><li>Botão Abrir em cada escola, com equipe, gráficos e estudantes</li><li>Direção e secretaria da escola veem os gráficos da própria escola</li></ul></div>
+    <div class="sx-vis"><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/pei/img/escola.jpg" alt="Página da escola com gráficos e lista de estudantes" width="1100" height="686" loading="lazy"></div></div></div></section>
+  <section class="sx-row sx-alt"><div class="wrap sx-grid">
+    <div class="sx-text"><p class="sx-k">Cada estudante</p><h2>Três documentos, uma só página</h2><p>Na página do estudante ficam o estudo de caso, o PAEE e o PEI, com a situação de cada um, quem fez a última alteração e quem acompanha o caso na escola.</p><ul class="sx-list"><li>Equipe do estudante: AEE, sala comum e apoio</li><li>PEI com atividades do AEE, acessibilidade, monitoramento e devolutiva</li><li>Parecer da Secretaria direto no documento</li></ul></div>
+    <div class="sx-vis"><div class="sx-frame"><div class="sx-bar"><i></i><i></i><i></i></div><img src="/pei/img/estudante.jpg" alt="Página do estudante com os três documentos" width="1100" height="686" loading="lazy"></div></div></div></section>
+  <section class="sx-row"><div class="wrap sx-grid sx-rev">
+    <div class="sx-text"><p class="sx-k">A família participa</p><h2>Painel simples, por link de convite</h2><p>A escola gera um link e envia pelo WhatsApp. A família cria o acesso em um minuto e cai direto na página do próprio filho, com aviso de privacidade.</p><ul class="sx-list"><li>Lê os planos já revisados pela escola</li><li>Conta como o filho está em casa, e o relato chega à equipe</li><li>Confirma "Li, estou ciente", com data e hora, e baixa o PDF</li><li>Não vê campos reservados nem o parecer interno da Secretaria</li></ul></div>
+    <div class="sx-vis"><div class="sx-phones"><div class="sx-phone"><img src="/pei/img/fam-convite.jpg" alt="Convite da família, com aviso de privacidade" width="390" height="726" loading="lazy"></div><div class="sx-phone sx-p2"><img src="/pei/img/fam-filho.jpg" alt="Página do filho no painel da família" width="390" height="843" loading="lazy"></div></div></div></div></section>
+  <section class="sx-row sx-alt"><div class="wrap sx-grid">
+    <div class="sx-text"><p class="sx-k">PDF oficial</p><h2>Pronto para imprimir, assinar e arquivar</h2><p>O PDF sai com o cabeçalho da Prefeitura e da Secretaria, os dados da escola do estudante, numeração de páginas e linhas de assinatura. Há uma versão para a equipe e outra para a família.</p><ul class="sx-list"><li>Cabeçalho oficial enviado pela própria Secretaria</li><li>Linhas de assinatura da professora, da pedagoga, da Secretaria e da família</li><li>Ciência da família registrada no documento</li></ul></div>
+    <div class="sx-vis"><div class="pei-pdfs"><div class="sx-frame"><img src="/pei/img/pdf-equipe.jpg" alt="PDF oficial do PAEE para a equipe, com cabeçalho da Prefeitura" width="910" height="1287" loading="lazy"></div><div class="sx-frame"><img src="/pei/img/pdf-familia.jpg" alt="PDF do plano para a família" width="910" height="1287" loading="lazy"></div></div></div></div></section>
+
+  <section id="acessos">
+    <div class="wrap">
+      <h2>Cada pessoa vê só o que precisa</h2>
+      <p class="intro">Nove perfis de acesso, do Secretário de Educação à família. Cada um com seu login e senha.</p>
+      <div class="sx-chips"><div class="sx-chip"><b>Secretário(a) e Diretor(a) de Educação</b><span>Veem toda a rede e homologam os planos</span></div><div class="sx-chip"><b>Técnicos da Secretaria</b><span>Veem toda a rede e dão o parecer técnico</span></div><div class="sx-chip"><b>Direção da escola</b><span>Acompanha a escola e cadastra equipe e famílias</span></div><div class="sx-chip"><b>Pedagoga</b><span>Revisa e envia à Secretaria; cadastra a equipe</span></div><div class="sx-chip"><b>Secretaria da escola</b><span>Estudantes e estudo de caso; cadastra equipe e famílias</span></div><div class="sx-chip"><b>Professor(a) do AEE</b><span>Preenche estudo de caso, PAEE e PEI</span></div><div class="sx-chip"><b>Professor(a) da sala comum</b><span>Registra no PEI as adaptações da sala</span></div><div class="sx-chip"><b>Profissional de apoio</b><span>Consulta só as orientações práticas</span></div><div class="sx-chip"><b>Família ou responsável</b><span>Lê os planos liberados, relata e confirma a ciência</span></div></div>
+    </div>
+  </section>
+
+  <section class="sx-dark">
+    <div class="wrap">
+      <h2>Cuidado com os dados das crianças</h2>
+      <p class="intro">São dados de crianças e de famílias. A proteção faz parte do sistema, e não de um complemento.</p>
+      <div class="sx-sec"><div><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><h3>Cada um vê só o seu</h3><p>Quem não acompanha o estudante não abre o documento. Campos reservados só aparecem para quem acompanha o caso.</p></div><div><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 8v5l3 2"/></svg></span><h3>Autoria e histórico</h3><p>Cada campo mostra quem escreveu e quando. Nada se apaga, e a Secretaria consulta a lista de atividades.</p></div><div><span class="sx-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/></svg></span><h3>Orientações no formulário</h3><p>O próprio formulário orienta a não registrar diagnóstico (CID) nem medicação, e o laudo é opcional.</p></div></div>
+    </div>
+  </section>
+
+  <section class="sx-alt" style="background:#fff">
+    <div class="wrap">
+      <h2>Como começar</h2>
+      <p class="intro">Do primeiro contato ao uso no dia a dia, a Lexxo acompanha cada etapa.</p>
+      <div class="sx-steps">
+        <div class="sx-step"><b>Conversa</b><span>Apresentação do sistema à Secretaria.</span></div>
+        <div class="sx-step"><b>Cadastro da rede</b><span>Município, cabeçalho oficial e escolas.</span></div>
+        <div class="sx-step"><b>Equipe</b><span>Técnicos, direções e pedagogas, cada um com seu acesso.</span></div>
+        <div class="sx-step"><b>Treinamento</b><span>Prática com dados de exemplo.</span></div>
+        <div class="sx-step"><b>Uso no dia a dia</b><span>Suporte direto pelo WhatsApp.</span></div>
+      </div>
+      <p class="note" style="margin-top:22px">A contratação por órgão público segue o processo formal do município. Fale com a gente para receber uma proposta.</p>
+    </div>
+  </section>
+
+  <section class="light">
+    <div class="wrap faq">
+      <h2>Perguntas frequentes</h2>
+      <p class="intro">As dúvidas mais comuns de quem está conhecendo o PEI - PAEE.</p>
+      <details><summary>Preciso instalar alguma coisa?</summary><p>Não. O sistema abre no navegador, no computador ou no celular. A Lexxo deixa a rede pronta e entrega os acessos.</p></details>
+      <details><summary>Serve para a minha rede de ensino?</summary><p>Sim. O sistema é configurado para cada município, com o nome, o cabeçalho oficial e as escolas da rede.</p></details>
+      <details><summary>Precisa de laudo para entrar no sistema?</summary><p>Não. Seguindo a Portaria MEC nº 421/2026, a matrícula e o atendimento não dependem de laudo. O campo é opcional.</p></details>
+      <details><summary>A família consegue ver os planos?</summary><p>Sim, só os do próprio filho e depois de revisados pela escola, sem os campos reservados. Ela também relata como o filho está em casa e confirma a leitura.</p></details>
+      <details><summary>O documento pode ser impresso?</summary><p>Sim. O sistema gera o PDF oficial com cabeçalho, numeração e linhas de assinatura.</p></details>
+      <details><summary>E o suporte?</summary><p>É feito pelo WhatsApp (43) 99937-1415, por quem desenvolveu o sistema.</p></details>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="wrap">
+      <h2>Vamos apresentar à sua rede?</h2>
+      <p>Agende uma apresentação por chamada de vídeo, com uma rede de exemplo e nomes inventados.</p>
+      <div class="ctas">
+        <a class="btn btn-wa" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20sistema%20PEI%20-%20PAEE%20no%20site%20da%20Lexxo%20e%20quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar apresentação</a>
+        <a class="btn btn-line" href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20sistema%20PEI%20-%20PAEE%20no%20site%20da%20Lexxo%20e%20quero%20saber%20mais%20para%20a%20nossa%20rede%20de%20ensino." target="_blank" rel="noopener">Solicitar proposta</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Lexxo Sistemas</h4>
+        <p>Sistemas e aplicativos para o seu negócio funcionar melhor, prontos para usar ou feitos sob medida.</p>
+      </div>
+      <div>
+        <h4>Sistemas</h4>
+        <ul>
+          <li><a href="/food/">Lexxo Food</a></li>
+          <li><a href="/studio/">Lexxo Studio</a></li>
+          <li><a href="/secretario/">João, Secretário Escolar</a></li>
+          <li><a href="/pei/">PEI - PAEE</a></li>
+          <li><a href="/iuris/">Iuris</a></li>
+          <li><a href="/pdf/">Lexxo PDF Extract (grátis)</a></li>
+          <li><a href="/#sistemas">Oficina OS (em breve)</a></li>
+          <li><a href="/sob-medida/">Sob medida</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5543999371415?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Lexxo%20Sistemas%20e%20quero%20saber%20mais." target="_blank" rel="noopener">WhatsApp (43) 99937-1415</a></li>
+          <li><a href="https://instagram.com/lexxosistemas" target="_blank" rel="noopener">Instagram @lexxosistemas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Informações</h4>
+        <ul>
+          <li><a href="/iuris/termos/">Termos do Iuris e LGPD</a></li>
+          <li><a href="/termos/">Termos de uso (Studio)</a></li>
+          <li><a href="/privacidade/">Privacidade</a></li>
+          <li><a href="/reembolso/">Reembolso (7 dias)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fim"><span>&copy; 2026 Lexxo Sistemas. Cambará, Paraná.</span><span>João, Secretário Escolar, PEI - PAEE, Lexxo Food, Lexxo Studio, Iuris e Lexxo PDF Extract são produtos da Lexxo Sistemas.</span></div>
+    <p class="aviso-indep">A Lexxo Sistemas é uma empresa independente, sem vínculo com a SEED, os NREs, prefeituras ou outros órgãos públicos. Nomes de sistemas e órgãos são citados apenas para indicar compatibilidade.</p>
+  </div>
+</footer>
+<div class="sx-zoom" id="sxZoom" role="dialog" aria-label="Imagem ampliada"><span aria-hidden="true">&times;</span><img alt=""></div>
+<script>
+(function(){var z=document.getElementById('sxZoom'),im=z.querySelector('img');
+document.querySelectorAll('.sx-frame img,.sx-phone img').forEach(function(i){i.addEventListener('click',function(){im.src=i.src;im.alt=i.alt;z.classList.add('on');});});
+z.addEventListener('click',function(){z.classList.remove('on');});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')z.classList.remove('on');});})();
+</script>
+<script src="/assets/contador.js" defer></script>
+</body>
+</html>
